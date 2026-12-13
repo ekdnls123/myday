@@ -1,0 +1,3365 @@
+{
+"genres": [
+[
+"classical",
+"클래식",
+[
+[
+"piano",
+"피아노 독주"
+],
+[
+"violin",
+"바이올린"
+],
+[
+"cello",
+"첼로"
+],
+[
+"orchestra",
+"오케스트라"
+],
+[
+"chamber",
+"실내악"
+],
+[
+"symphony",
+"교향곡"
+],
+[
+"concerto",
+"협주곡"
+],
+[
+"baroque",
+"바로크 음악"
+]
+]
+],
+[
+"jazz",
+"재즈",
+[
+[
+"swing",
+"스윙 재즈"
+],
+[
+"bossa",
+"보사노바"
+],
+[
+"smooth",
+"스무스 재즈"
+],
+[
+"cool",
+"쿨 재즈"
+],
+[
+"piano",
+"재즈 피아노"
+]
+]
+],
+[
+"pop",
+"팝 음악",
+[
+[
+"pop",
+"팝"
+],
+[
+"synth",
+"신스팝"
+],
+[
+"indie",
+"인디팝"
+],
+[
+"city",
+"시티팝"
+],
+[
+"retro",
+"레트로팝"
+]
+]
+],
+[
+"hiphop",
+"힙합",
+[
+[
+"oldschool",
+"올드스쿨"
+],
+[
+"boombap",
+"붐뱁"
+],
+[
+"trap",
+"트랩"
+],
+[
+"jazzhop",
+"재즈힙합"
+],
+[
+"lofi",
+"로파이 힙합"
+]
+]
+],
+[
+"acoustic",
+"어쿠스틱",
+[
+[
+"guitar",
+"어쿠스틱 기타"
+],
+[
+"folk",
+"포크"
+],
+[
+"piano",
+"어쿠스틱 피아노"
+],
+[
+"ssw",
+"싱어송라이터"
+]
+]
+],
+[
+"inst",
+"연주곡",
+[
+[
+"piano",
+"피아노"
+],
+[
+"guitar",
+"기타"
+],
+[
+"violin",
+"바이올린"
+],
+[
+"cello",
+"첼로"
+],
+[
+"other",
+"기타 악기 연주"
+]
+]
+],
+[
+"electronic",
+"전자음악",
+[
+[
+"edm",
+"EDM"
+],
+[
+"house",
+"하우스"
+],
+[
+"ambient",
+"앰비언트"
+],
+[
+"trance",
+"트랜스"
+],
+[
+"synthwave",
+"신스웨이브"
+]
+]
+],
+[
+"etc",
+"기타",
+[
+[
+"world",
+"월드뮤직"
+],
+[
+"newage",
+"뉴에이지"
+],
+[
+"film",
+"영화 OST"
+],
+[
+"drama",
+"드라마 OST"
+],
+[
+"game",
+"게임 음악"
+]
+]
+]
+],
+"tracks": [
+{
+"id": "x001",
+"title": "Dark Side of your Heart",
+"artist": "Jeris",
+"cat": "jazz",
+"sub": "swing",
+"vocal": false,
+"seed": 1000,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/VJ_Memes/34424",
+"url": "https://ccmixter.org/content/VJ_Memes/VJ_Memes_-_Dark_Side_of_your_Heart.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Dark Side of your Heart\" — Jeris · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"morning",
+"walking"
+],
+"coverStyle": "jazz"
+},
+{
+"id": "x002",
+"title": "Cowboy Glitch (borja vs. go1dfish)",
+"artist": "spinningmerkaba",
+"cat": "jazz",
+"sub": "swing",
+"vocal": false,
+"seed": 1017,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/jlbrock44/33623",
+"url": "https://ccmixter.org/content/jlbrock44/jlbrock44_-_Cowboy_Glitch_(borja_vs._go1dfish).mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Cowboy Glitch (borja vs. go1dfish)\" — spinningmerkaba · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"morning",
+"walking"
+],
+"coverStyle": "jazz"
+},
+{
+"id": "x003",
+"title": "Ophelia's Song — Moontan's Arrangement",
+"artist": "m0°ntan",
+"cat": "jazz",
+"sub": "bossa",
+"vocal": true,
+"seed": 1034,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/moontan/19249",
+"url": "https://ccmixter.org/content/moontan/moontan_-_Ophelia_s_Song_Moontan_s_Arrangement.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"Ophelia's Song — Moontan's Arrangement\" — m0°ntan · ccMixter · CC BY",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"morning",
+"relax"
+],
+"coverStyle": "jazz"
+},
+{
+"id": "x004",
+"title": "Tanto Ruido (Bossa Nova Remix)",
+"artist": "Klaus_N",
+"cat": "jazz",
+"sub": "bossa",
+"vocal": true,
+"seed": 1051,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/Klaus_Neumaier/7595",
+"url": "https://ccmixter.org/content/Klaus_Neumaier/Klaus_Neumaier_-_Tanto_Ruido_(Bossa_Nova_Remix).mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"Tanto Ruido (Bossa Nova Remix)\" — Klaus_N · ccMixter · CC BY",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"morning",
+"relax"
+],
+"coverStyle": "jazz"
+},
+{
+"id": "x005",
+"title": "Jazzy eve of heavy seas",
+"artist": "Wired Ant",
+"cat": "jazz",
+"sub": "cool",
+"vocal": false,
+"seed": 1068,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/Wired_Ant/38009",
+"url": "https://ccmixter.org/content/Wired_Ant/Wired_Ant_-_Jazzy_eve_of_heavy_seas.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Jazzy eve of heavy seas\" — Wired Ant · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"relax",
+"night"
+],
+"coverStyle": "jazz"
+},
+{
+"id": "x006",
+"title": "A Memory To Drown Me In",
+"artist": "Subliminal",
+"cat": "jazz",
+"sub": "cool",
+"vocal": true,
+"seed": 1085,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/subliminal/29049",
+"url": "https://ccmixter.org/content/subliminal/subliminal_-_A_Memory_To_Drown_Me_In.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"A Memory To Drown Me In\" — Subliminal · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"relax",
+"night"
+],
+"coverStyle": "jazz"
+},
+{
+"id": "x007",
+"title": "Kinda green (ft. doxent)",
+"artist": "robwalkerpoet",
+"cat": "jazz",
+"sub": "piano",
+"vocal": false,
+"seed": 1102,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/robwalkerpoet/45701",
+"url": "https://ccmixter.org/content/robwalkerpoet/robwalkerpoet_-_Kinda_green_(ft._doxent).mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Kinda green (ft. doxent)\" — robwalkerpoet · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"relax",
+"night"
+],
+"coverStyle": "jazz"
+},
+{
+"id": "x008",
+"title": "all the time (dogmix)",
+"artist": "oldDog",
+"cat": "pop",
+"sub": "pop",
+"vocal": true,
+"seed": 1119,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/oldDog/24618",
+"url": "https://ccmixter.org/content/oldDog/oldDog_-_all_the_time_(dogmix).mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"all the time (dogmix)\" — oldDog · ccMixter · CC BY 3.0",
+"moods": [
+"happy",
+"excited"
+],
+"situ": [
+"walking",
+"morning"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x009",
+"title": "Give It Up",
+"artist": "Steven M Bryant",
+"cat": "pop",
+"sub": "pop",
+"vocal": true,
+"seed": 1136,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/stevieb357/32265",
+"url": "https://ccmixter.org/content/stevieb357/stevieb357_-_Give_It_Up.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Give It Up\" — Steven M Bryant · ccMixter · CC BY 3.0",
+"moods": [
+"happy",
+"excited"
+],
+"situ": [
+"walking",
+"morning"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x010",
+"title": "Harmony",
+"artist": "logos",
+"cat": "pop",
+"sub": "pop",
+"vocal": true,
+"seed": 1153,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/Mseq/28461",
+"url": "https://ccmixter.org/content/Mseq/Mseq_-_Harmony.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Harmony\" — logos · ccMixter · CC BY 3.0",
+"moods": [
+"happy",
+"excited"
+],
+"situ": [
+"walking",
+"morning"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x011",
+"title": "Dirtbag",
+"artist": "Geert Veneklaas",
+"cat": "pop",
+"sub": "synth",
+"vocal": true,
+"seed": 1170,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/geertveneklaas/20766",
+"url": "https://ccmixter.org/content/geertveneklaas/geertveneklaas_-_Dirtbag.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"Dirtbag\" — Geert Veneklaas · ccMixter · CC BY",
+"moods": [
+"happy",
+"excited"
+],
+"situ": [
+"exercise",
+"night"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x012",
+"title": "Light Me On Fire",
+"artist": "Admiral Bob",
+"cat": "pop",
+"sub": "city",
+"vocal": false,
+"seed": 1187,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/admiralbob77/30046",
+"url": "https://ccmixter.org/content/admiralbob77/admiralbob77_-_Light_Me_On_Fire.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"Light Me On Fire\" — Admiral Bob · ccMixter · CC BY",
+"moods": [
+"happy",
+"excited"
+],
+"situ": [
+"night",
+"walking"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x013",
+"title": "PeaceLoveSoul",
+"artist": "Jeris",
+"cat": "pop",
+"sub": "city",
+"vocal": true,
+"seed": 1204,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/VJ_Memes/35859",
+"url": "https://ccmixter.org/content/VJ_Memes/VJ_Memes_-_PeaceLoveSoul_1.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"PeaceLoveSoul\" — Jeris · ccMixter · CC BY 3.0",
+"moods": [
+"happy",
+"excited"
+],
+"situ": [
+"night",
+"walking"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x014",
+"title": "I dunno",
+"artist": "grapes",
+"cat": "hiphop",
+"sub": "boombap",
+"vocal": false,
+"seed": 1221,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/grapes/16626",
+"url": "https://ccmixter.org/content/grapes/grapes_-_I_dunno.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"I dunno\" — grapes · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"walking",
+"exercise"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x015",
+"title": "Drops of H2O ( The Filtered Water Treatment )",
+"artist": "J.Lang",
+"cat": "hiphop",
+"sub": "boombap",
+"vocal": false,
+"seed": 1238,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/djlang59/37792",
+"url": "https://ccmixter.org/content/djlang59/djlang59_-_Drops_of_H2O_(_The_Filtered_Water_Treatment_).mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Drops of H2O ( The Filtered Water Treatment )\" — J.Lang · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"walking",
+"exercise"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x016",
+"title": "Parametaphoriquement",
+"artist": "gmz",
+"cat": "hiphop",
+"sub": "boombap",
+"vocal": true,
+"seed": 1255,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/gmz/19367",
+"url": "https://ccmixter.org/content/gmz/gmz_-_Parametaphoriquement.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Parametaphoriquement\" — gmz · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"walking",
+"exercise"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x017",
+"title": "Bilderbergin",
+"artist": "Robbero",
+"cat": "hiphop",
+"sub": "trap",
+"vocal": true,
+"seed": 1272,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/Robbero/53179",
+"url": "https://ccmixter.org/content/Robbero/Robbero_-_Bilderbergin.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Bilderbergin\" — Robbero · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"exercise",
+"night"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x018",
+"title": "Slow down move over",
+"artist": "reiswerk",
+"cat": "hiphop",
+"sub": "trap",
+"vocal": true,
+"seed": 1289,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/Reiswerk/61062",
+"url": "https://ccmixter.org/content/Reiswerk/Reiswerk_-_Slow_down_move_over.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Slow down move over\" — reiswerk · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"exercise",
+"night"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x019",
+"title": "PARIS",
+"artist": "Bocrew",
+"cat": "hiphop",
+"sub": "jazzhop",
+"vocal": false,
+"seed": 1306,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/BOCrew/24458",
+"url": "https://ccmixter.org/content/BOCrew/BOCrew_-_PARIS.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"PARIS\" — Bocrew · ccMixter · CC BY",
+"moods": [
+"tired",
+"calm"
+],
+"situ": [
+"focus",
+"night"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x020",
+"title": "donnieozone and mag On My Way",
+"artist": "magmavander",
+"cat": "hiphop",
+"sub": "jazzhop",
+"vocal": true,
+"seed": 1323,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/magmavander/43060",
+"url": "https://ccmixter.org/content/magmavander/magmavander_-_donnieozone_and_mag_On_My_Way.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"donnieozone and mag On My Way\" — magmavander · ccMixter · CC BY 3.0",
+"moods": [
+"tired",
+"calm"
+],
+"situ": [
+"focus",
+"night"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x021",
+"title": "Hidden Blues",
+"artist": "Pitx",
+"cat": "hiphop",
+"sub": "lofi",
+"vocal": false,
+"seed": 1340,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/Pitx/27007",
+"url": "https://ccmixter.org/content/Pitx/Pitx_-_Hidden_Blues.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Hidden Blues\" — Pitx · ccMixter · CC BY 3.0",
+"moods": [
+"tired",
+"calm"
+],
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x022",
+"title": "Bathroom Blues",
+"artist": "Fireproof_Babies",
+"cat": "hiphop",
+"sub": "lofi",
+"vocal": false,
+"seed": 1357,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/Fireproof_Babies/11671",
+"url": "https://ccmixter.org/content/Fireproof_Babies/Fireproof_Babies_-_Bathroom_Blues.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Bathroom Blues\" — Fireproof_Babies · ccMixter · CC BY 3.0",
+"moods": [
+"tired",
+"calm"
+],
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x023",
+"title": "Good to get it out",
+"artist": "charlie_charles",
+"cat": "hiphop",
+"sub": "lofi",
+"vocal": false,
+"seed": 1374,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/charliecharles/54970",
+"url": "https://ccmixter.org/content/charliecharles/charliecharles_-_Good_to_get_it_out.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Good to get it out\" — charlie_charles · ccMixter · CC BY 3.0",
+"moods": [
+"tired",
+"calm"
+],
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"coverStyle": "lofi"
+},
+{
+"id": "x024",
+"title": "Guitar & Saxophone (Instrumental)",
+"artist": "Aussens@iter",
+"cat": "acoustic",
+"sub": "guitar",
+"vocal": false,
+"seed": 1391,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/tobias_weber/57935",
+"url": "https://ccmixter.org/content/tobias_weber/tobias_weber_-_Guitar_Saxophone_(Instrumental)_1.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"Guitar & Saxophone (Instrumental)\" — Aussens@iter · ccMixter · CC BY",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"morning",
+"relax"
+],
+"coverStyle": "acoustic"
+},
+{
+"id": "x025",
+"title": "Terra Incognita(remix)",
+"artist": "@nop",
+"cat": "acoustic",
+"sub": "guitar",
+"vocal": true,
+"seed": 1408,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/Lancefield/24740",
+"url": "https://ccmixter.org/content/Lancefield/Lancefield_-_Terra_Incognita(remix).mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Terra Incognita(remix)\" — @nop · ccMixter · CC BY 3.0",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"morning",
+"relax"
+],
+"coverStyle": "acoustic"
+},
+{
+"id": "x026",
+"title": "Skydance (floatation device mix)",
+"artist": "shagrugge",
+"cat": "acoustic",
+"sub": "guitar",
+"vocal": true,
+"seed": 1425,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/shagrugge/3953",
+"url": "https://ccmixter.org/content/shagrugge/shagrugge_-_Skydance_(floatation_device_mix).mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"Skydance (floatation device mix)\" — shagrugge · ccMixter · CC BY",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"morning",
+"relax"
+],
+"coverStyle": "acoustic"
+},
+{
+"id": "x027",
+"title": "Ethereal Space (cdk Mix)",
+"artist": "cdk",
+"cat": "acoustic",
+"sub": "piano",
+"vocal": true,
+"seed": 1442,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/cdk/34151",
+"url": "https://ccmixter.org/content/cdk/cdk_-_Ethereal_Space_(cdk_Mix).mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Ethereal Space (cdk Mix)\" — cdk · ccMixter · CC BY 3.0",
+"moods": [
+"sad",
+"calm"
+],
+"situ": [
+"healing",
+"night"
+],
+"coverStyle": "acoustic"
+},
+{
+"id": "x028",
+"title": "Welcome the Fall",
+"artist": "boomaga",
+"cat": "acoustic",
+"sub": "piano",
+"vocal": true,
+"seed": 1459,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/boomaga/34476",
+"url": "https://ccmixter.org/content/boomaga/boomaga_-_Welcome_the_Fall.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Welcome the Fall\" — boomaga · ccMixter · CC BY 3.0",
+"moods": [
+"sad",
+"calm"
+],
+"situ": [
+"healing",
+"night"
+],
+"coverStyle": "acoustic"
+},
+{
+"id": "x029",
+"title": "Where the Moon Shines Bright",
+"artist": "Kara Square",
+"cat": "acoustic",
+"sub": "ssw",
+"vocal": true,
+"seed": 1476,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/mindmapthat/62227",
+"url": "https://ccmixter.org/content/mindmapthat/mindmapthat_-_Where_the_Moon_Shines_Bright_1.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Where the Moon Shines Bright\" — Kara Square · ccMixter · CC BY 3.0",
+"moods": [
+"sad",
+"calm"
+],
+"situ": [
+"night",
+"healing"
+],
+"coverStyle": "acoustic"
+},
+{
+"id": "x030",
+"title": "Silence Await",
+"artist": "cdk",
+"cat": "inst",
+"sub": "piano",
+"vocal": false,
+"seed": 1493,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/cdk/17432",
+"url": "https://ccmixter.org/content/cdk/cdk_-_Silence_Await.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Silence Await\" — cdk · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"situ": [
+"focus",
+"night",
+"healing"
+],
+"coverStyle": "piano"
+},
+{
+"id": "x031",
+"title": "Dj Rkod - Pulse (George Ellinas Remix)",
+"artist": "George_Ellinas",
+"cat": "inst",
+"sub": "piano",
+"vocal": false,
+"seed": 1510,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/George_Ellinas/14073",
+"url": "https://ccmixter.org/content/George_Ellinas/George_Ellinas_-_Dj_Rkod_-_Pulse_(George_Ellinas_Remix).mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Dj Rkod - Pulse (George Ellinas Remix)\" — George_Ellinas · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"situ": [
+"focus",
+"night",
+"healing"
+],
+"coverStyle": "piano"
+},
+{
+"id": "x032",
+"title": "Spinnin'",
+"artist": "Alex",
+"cat": "inst",
+"sub": "guitar",
+"vocal": false,
+"seed": 1527,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/AlexBeroza/32423",
+"url": "https://ccmixter.org/content/AlexBeroza/AlexBeroza_-_Spinnin_.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Spinnin'\" — Alex · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"sad"
+],
+"situ": [
+"relax",
+"morning"
+],
+"coverStyle": "piano"
+},
+{
+"id": "x033",
+"title": "Two Guitars",
+"artist": "Admiral Bob",
+"cat": "inst",
+"sub": "guitar",
+"vocal": false,
+"seed": 1544,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/admiralbob77/35879",
+"url": "https://ccmixter.org/content/admiralbob77/admiralbob77_-_Two_Guitars.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Two Guitars\" — Admiral Bob · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"sad"
+],
+"situ": [
+"relax",
+"morning"
+],
+"coverStyle": "piano"
+},
+{
+"id": "x034",
+"title": "Quiet Rain",
+"artist": "onlymeith",
+"cat": "inst",
+"sub": "violin",
+"vocal": false,
+"seed": 1561,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/onlymeith/33867",
+"url": "https://ccmixter.org/content/onlymeith/onlymeith_-_Quiet_Rain.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Quiet Rain\" — onlymeith · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"sad"
+],
+"situ": [
+"healing",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "x035",
+"title": "Waiting",
+"artist": "teru",
+"cat": "inst",
+"sub": "violin",
+"vocal": false,
+"seed": 1578,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/teru/8988",
+"url": "https://ccmixter.org/content/teru/teru_-_Waiting.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"Waiting\" — teru · ccMixter · CC BY",
+"moods": [
+"calm",
+"sad"
+],
+"situ": [
+"healing",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "x036",
+"title": "The Long Goodbye",
+"artist": "John Pazdan",
+"cat": "inst",
+"sub": "cello",
+"vocal": false,
+"seed": 1595,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/flatwound/14476",
+"url": "https://ccmixter.org/content/flatwound/flatwound_-_The_Long_Goodbye.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"The Long Goodbye\" — John Pazdan · ccMixter · CC BY",
+"moods": [
+"sad",
+"calm"
+],
+"situ": [
+"focus",
+"healing"
+],
+"coverStyle": "piano"
+},
+{
+"id": "x037",
+"title": "REQUIEM FOR A LOVE",
+"artist": "Bocrew",
+"cat": "inst",
+"sub": "cello",
+"vocal": false,
+"seed": 1612,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/BOCrew/36439",
+"url": "https://ccmixter.org/content/BOCrew/BOCrew_-_REQUIEM_FOR_A_LOVE.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"REQUIEM FOR A LOVE\" — Bocrew · ccMixter · CC BY 3.0",
+"moods": [
+"sad",
+"calm"
+],
+"situ": [
+"focus",
+"healing"
+],
+"coverStyle": "piano"
+},
+{
+"id": "x038",
+"title": "Blue Sky Blues",
+"artist": "Kara Square",
+"cat": "inst",
+"sub": "other",
+"vocal": false,
+"seed": 1629,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/mindmapthat/60675",
+"url": "https://ccmixter.org/content/mindmapthat/mindmapthat_-_Blue_Sky_Blues_1.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Blue Sky Blues\" — Kara Square · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"sad"
+],
+"situ": [
+"focus",
+"healing"
+],
+"coverStyle": "piano"
+},
+{
+"id": "x039",
+"title": "This way >>",
+"artist": "ScOmBer",
+"cat": "electronic",
+"sub": "edm",
+"vocal": true,
+"seed": 1646,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/scomber/45961",
+"url": "https://ccmixter.org/content/scomber/scomber_-_This_way_.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"This way >>\" — ScOmBer · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"exercise"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x040",
+"title": "Hang Low",
+"artist": "Zep Hurme",
+"cat": "electronic",
+"sub": "edm",
+"vocal": true,
+"seed": 1663,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/zep_hurme/60074",
+"url": "https://ccmixter.org/content/zep_hurme/zep_hurme_-_Hang_Low.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Hang Low\" — Zep Hurme · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"exercise"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x041",
+"title": "pROgraM vs. Us3R",
+"artist": "morgantj",
+"cat": "electronic",
+"sub": "house",
+"vocal": false,
+"seed": 1680,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/morgantj/30328",
+"url": "https://ccmixter.org/content/morgantj/morgantj_-_pROgraM_vs._Us3R.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"pROgraM vs. Us3R\" — morgantj · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"exercise",
+"walking"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x042",
+"title": "Come Inside",
+"artist": "Madam Snowflake",
+"cat": "electronic",
+"sub": "house",
+"vocal": true,
+"seed": 1697,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/snowflake/59564",
+"url": "https://ccmixter.org/content/snowflake/snowflake_-_Come_Inside_1.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Come Inside\" — Madam Snowflake · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"exercise",
+"walking"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x043",
+"title": "Never Heard a Rhyme Like This Before",
+"artist": "Scott Altham",
+"cat": "electronic",
+"sub": "ambient",
+"vocal": false,
+"seed": 1714,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/scottaltham/18619",
+"url": "https://ccmixter.org/content/scottaltham/scottaltham_-_Never_Heard_a_Rhyme_Like_This_Before.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"Never Heard a Rhyme Like This Before\" — Scott Altham · ccMixter · CC BY",
+"moods": [
+"tired",
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"healing",
+"night"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x044",
+"title": "sevenhundredbeats",
+"artist": "duncan_beattie",
+"cat": "electronic",
+"sub": "ambient",
+"vocal": false,
+"seed": 1731,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/duncan_beattie/7116",
+"url": "https://ccmixter.org/content/duncan_beattie/duncan_beattie_-_sevenhundredbeats.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"sevenhundredbeats\" — duncan_beattie · ccMixter · CC BY",
+"moods": [
+"tired",
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"healing",
+"night"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x045",
+"title": "L4M feat. Snowflake - Hot Core (down below)",
+"artist": "l4m",
+"cat": "electronic",
+"sub": "trance",
+"vocal": true,
+"seed": 1748,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/L4M/30649",
+"url": "https://ccmixter.org/content/L4M/L4M_-_L4M_feat._Snowflake_-_Hot_Core_(down_below).mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"L4M feat. Snowflake - Hot Core (down below)\" — l4m · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"exercise"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x046",
+"title": "Amari wakaranai kedo",
+"artist": "kulimu",
+"cat": "electronic",
+"sub": "trance",
+"vocal": false,
+"seed": 1765,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/kulimu/13575",
+"url": "https://ccmixter.org/content/kulimu/kulimu_-_Amari_wakaranai_kedo.mp3",
+"license": "CC BY",
+"licenseUrl": "http://creativecommons.org/licenses/by/2.5/",
+"credit": "\"Amari wakaranai kedo\" — kulimu · ccMixter · CC BY",
+"moods": [
+"excited"
+],
+"situ": [
+"exercise"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x047",
+"title": "naotko",
+"artist": "naotko",
+"cat": "electronic",
+"sub": "synthwave",
+"vocal": true,
+"seed": 1782,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/naotko/42910",
+"url": "https://ccmixter.org/content/naotko/naotko_-_naotko.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"naotko\" — naotko · ccMixter · CC BY 3.0",
+"moods": [
+"excited"
+],
+"situ": [
+"night",
+"walking"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "x048",
+"title": "Plains",
+"artist": "gurdonark",
+"cat": "etc",
+"sub": "world",
+"vocal": false,
+"seed": 1799,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/gurdonark/19734",
+"url": "https://ccmixter.org/content/gurdonark/gurdonark_-_Plains.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Plains\" — gurdonark · ccMixter · CC BY 3.0",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"walking",
+"relax"
+],
+"coverStyle": "healing"
+},
+{
+"id": "x049",
+"title": "Winters of our Gratitude",
+"artist": "Ivan Chew",
+"cat": "etc",
+"sub": "world",
+"vocal": false,
+"seed": 1816,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/ramblinglibrarian/40159",
+"url": "https://ccmixter.org/content/ramblinglibrarian/ramblinglibrarian_-_Winters_of_our_Gratitude.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Winters of our Gratitude\" — Ivan Chew · ccMixter · CC BY 3.0",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"walking",
+"relax"
+],
+"coverStyle": "healing"
+},
+{
+"id": "x050",
+"title": "Lotus Cube",
+"artist": "Budapest BluesBoy",
+"cat": "etc",
+"sub": "world",
+"vocal": false,
+"seed": 1833,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/hepepe/27374",
+"url": "https://ccmixter.org/content/hepepe/hepepe_-_Lotus_Cube.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"Lotus Cube\" — Budapest BluesBoy · ccMixter · CC BY 3.0",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"walking",
+"relax"
+],
+"coverStyle": "healing"
+},
+{
+"id": "x051",
+"title": "holy",
+"artist": "Dirk Ködderitzsch",
+"cat": "etc",
+"sub": "newage",
+"vocal": false,
+"seed": 1850,
+"source": "ccMixter",
+"page": "https://ccmixter.org/files/dirkk__dderitzsch/54055",
+"url": "https://ccmixter.org/content/dirkk__dderitzsch/dirkk_dderitzsch_-_holy.mp3",
+"license": "CC BY 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+"credit": "\"holy\" — Dirk Ködderitzsch · ccMixter · CC BY 3.0",
+"moods": [
+"calm",
+"angry",
+"sad"
+],
+"situ": [
+"healing",
+"night"
+],
+"coverStyle": "healing"
+},
+{
+"id": "w052",
+"title": "쇼팽 · 마주르카 Op.50 No.1",
+"artist": "Frédéric Chopin",
+"cat": "classical",
+"sub": "piano",
+"vocal": false,
+"seed": 1867,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Chopin_-_Mazurka-op-50-no-1.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Chopin_-_Mazurka-op-50-no-1.ogg",
+"license": "CC0",
+"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"credit": "\"쇼팽 · 마주르카 Op.50 No.1\" — Frédéric Chopin · Wikimedia Commons · CC0",
+"moods": [
+"calm",
+"sad",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w053",
+"title": "쇼팽 · 타란텔라 Op.43",
+"artist": "Olga Gurevich (연주)",
+"cat": "classical",
+"sub": "piano",
+"vocal": false,
+"seed": 1884,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Chopin-tarantelle-op43.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Chopin-tarantelle-op43.ogg",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"credit": "\"쇼팽 · 타란텔라 Op.43\" — Olga Gurevich (연주) · Wikimedia Commons · CC BY-SA 4.0",
+"moods": [
+"calm",
+"sad",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w054",
+"title": "바흐 · 무반주 바이올린 파르티타 2번 알르망드",
+"artist": "J.S. Bach",
+"cat": "classical",
+"sub": "violin",
+"vocal": false,
+"seed": 1901,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Bach_Partita_2_-_Allemanda_-_18-04-2013.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bach_Partita_2_-_Allemanda_-_18-04-2013.ogg",
+"license": "CC0",
+"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"credit": "\"바흐 · 무반주 바이올린 파르티타 2번 알르망드\" — J.S. Bach · Wikimedia Commons · CC0",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w055",
+"title": "바흐 · 무반주 바이올린 파르티타 3번 가보트",
+"artist": "Vicond (연주)",
+"cat": "classical",
+"sub": "violin",
+"vocal": false,
+"seed": 1918,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:J.S.Bach_partita_No.3_Gavotte_in_Rondeau.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/J.S.Bach_partita_No.3_Gavotte_in_Rondeau.ogg",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"credit": "\"바흐 · 무반주 바이올린 파르티타 3번 가보트\" — Vicond (연주) · Wikimedia Commons · CC BY 3.0",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w056",
+"title": "바흐 · 무반주 첼로 모음곡",
+"artist": "John Michel (연주)",
+"cat": "classical",
+"sub": "cello",
+"vocal": false,
+"seed": 1935,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Allemande.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Allemande.ogg",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"credit": "\"바흐 · 무반주 첼로 모음곡\" — John Michel (연주) · Wikimedia Commons · CC BY-SA 3.0",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w057",
+"title": "그리그 · 페르 귄트 「아침」",
+"artist": "Musopen Symphony Orchestra",
+"cat": "classical",
+"sub": "orchestra",
+"vocal": false,
+"seed": 1952,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Musopen_-_Morning.ogg",
+"license": "Public domain",
+"licenseUrl": "",
+"credit": "\"그리그 · 페르 귄트 「아침」\" — Musopen Symphony Orchestra · Wikimedia Commons · Public domain",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"morning",
+"focus"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w058",
+"title": "그리그 · 산속 마왕의 궁전에서",
+"artist": "Musopen Symphony Orchestra",
+"cat": "classical",
+"sub": "orchestra",
+"vocal": false,
+"seed": 1969,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+"license": "Public domain",
+"licenseUrl": "",
+"credit": "\"그리그 · 산속 마왕의 궁전에서\" — Musopen Symphony Orchestra · Wikimedia Commons · Public domain",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"morning",
+"focus"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w059",
+"title": "브람스 · 클라리넷 트리오 3악장",
+"artist": "Paul Pitman 외 (연주)",
+"cat": "classical",
+"sub": "chamber",
+"vocal": false,
+"seed": 1986,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Brahms_Clarinet_Trio_3.oga",
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Brahms_Clarinet_Trio_3.oga",
+"license": "CC0",
+"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"credit": "\"브람스 · 클라리넷 트리오 3악장\" — Paul Pitman 외 (연주) · Wikimedia Commons · CC0",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w060",
+"title": "코렐리 · 트리오 소나타 11-2",
+"artist": "RP & E Goldstein (연주)",
+"cat": "classical",
+"sub": "chamber",
+"vocal": false,
+"seed": 2003,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Corelli-Trio_Sonata_11-2.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Corelli-Trio_Sonata_11-2.ogg",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"credit": "\"코렐리 · 트리오 소나타 11-2\" — RP & E Goldstein (연주) · Wikimedia Commons · CC BY-SA 2.0",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w061",
+"title": "드보르자크 · 교향곡 9번 「신세계로부터」 1악장 (발췌)",
+"artist": "hr-Sinfonieorchester",
+"cat": "classical",
+"sub": "symphony",
+"vocal": false,
+"seed": 2020,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Dvo%C5%99%C3%A1k_Symphony_no._9_1st_movement_excerpt.mp3",
+"url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Anton%C3%ADn_Dvo%C5%99%C3%A1k_Symphony_no._9_1st_movement_excerpt.mp3",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"credit": "\"드보르자크 · 교향곡 9번 「신세계로부터」 1악장 (발췌)\" — hr-Sinfonieorchester · Wikimedia Commons · CC BY-SA 4.0",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w062",
+"title": "모차르트 · 교향곡 41번 「주피터」 3악장",
+"artist": "W.A. Mozart",
+"cat": "classical",
+"sub": "symphony",
+"vocal": false,
+"seed": 2037,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_No._41_3rd_Movement_(Jupiter),_K.551.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Wolfgang_Amadeus_Mozart_-_Symphony_No._41_3rd_Movement_%28Jupiter%29%2C_K.551.ogg",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"credit": "\"모차르트 · 교향곡 41번 「주피터」 3악장\" — W.A. Mozart · Wikimedia Commons · CC BY-SA 3.0",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w063",
+"title": "모차르트 · 바이올린 협주곡 1번 1악장",
+"artist": "European Archive",
+"cat": "classical",
+"sub": "concerto",
+"vocal": false,
+"seed": 2054,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Violin_Concerto_no._1_in_B_flat_major_K._207_I._Allegro_moderato_(Mozart)_European_Archive.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Violin_Concerto_no._1_in_B_flat_major_K._207_I._Allegro_moderato_%28Mozart%29_European_Archive.ogg",
+"license": "Public domain",
+"licenseUrl": "",
+"credit": "\"모차르트 · 바이올린 협주곡 1번 1악장\" — European Archive · Wikimedia Commons · Public domain",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w064",
+"title": "모차르트 · 협주곡 1번 F장조 2악장",
+"artist": "European Archive",
+"cat": "classical",
+"sub": "concerto",
+"vocal": false,
+"seed": 2071,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Mozart_Concerto_No.1_in_F_major_II._Andante_(Mozart)_European_Archive.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Mozart_Concerto_No.1_in_F_major_II._Andante_%28Mozart%29_European_Archive.ogg",
+"license": "Public domain",
+"licenseUrl": "",
+"credit": "\"모차르트 · 협주곡 1번 F장조 2악장\" — European Archive · Wikimedia Commons · Public domain",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w065",
+"title": "비발디 · 사계 중 「가을」",
+"artist": "Antonio Vivaldi",
+"cat": "classical",
+"sub": "baroque",
+"vocal": false,
+"seed": 2088,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga",
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"credit": "\"비발디 · 사계 중 「가을」\" — Antonio Vivaldi · Wikimedia Commons · CC BY-SA 4.0",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "w066",
+"title": "비발디 · 리코더 협주곡",
+"artist": "Antonio Vivaldi",
+"cat": "classical",
+"sub": "baroque",
+"vocal": false,
+"seed": 2105,
+"source": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Antonio_Vivaldi_-_concerto_for_recorder_-_3.ogg",
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Antonio_Vivaldi_-_concerto_for_recorder_-_3.ogg",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"credit": "\"비발디 · 리코더 협주곡\" — Antonio Vivaldi · Wikimedia Commons · CC BY-SA 3.0",
+"moods": [
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"relax"
+],
+"coverStyle": "piano"
+},
+{
+"id": "k_study_and_relax",
+"title": "Study And Relax",
+"artist": "Kevin MacLeod",
+"cat": "jazz",
+"sub": "smooth",
+"vocal": false,
+"seed": 1069,
+"source": "incompetech.com",
+"page": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Study And Relax.mp3",
+"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Study And Relax.mp3",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+"credit": "\"Study And Relax\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"relax",
+"night"
+],
+"coverStyle": "jazz"
+},
+{
+"id": "k_night_in_venice",
+"title": "Night in Venice",
+"artist": "Kevin MacLeod",
+"cat": "jazz",
+"sub": "smooth",
+"vocal": false,
+"seed": 1082,
+"source": "incompetech.com",
+"page": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night in Venice.mp3",
+"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night in Venice.mp3",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+"credit": "\"Night in Venice\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"relax",
+"night"
+],
+"coverStyle": "jazz"
+},
+{
+"id": "k_montauk_point",
+"title": "Montauk Point",
+"artist": "Kevin MacLeod",
+"cat": "pop",
+"sub": "indie",
+"vocal": false,
+"seed": 1030,
+"source": "incompetech.com",
+"page": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Montauk Point.mp3",
+"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Montauk Point.mp3",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+"credit": "\"Montauk Point\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License",
+"moods": [
+"happy",
+"excited"
+],
+"situ": [
+"walking",
+"morning"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "k_bummin_on_tremelo",
+"title": "Bummin on Tremelo",
+"artist": "Kevin MacLeod",
+"cat": "pop",
+"sub": "retro",
+"vocal": false,
+"seed": 952,
+"source": "incompetech.com",
+"page": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bummin on Tremelo.mp3",
+"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bummin on Tremelo.mp3",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+"credit": "\"Bummin on Tremelo\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License",
+"moods": [
+"happy",
+"excited"
+],
+"situ": [
+"walking",
+"morning"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "k_aerosol_of_my_love",
+"title": "Aerosol of my Love",
+"artist": "Kevin MacLeod",
+"cat": "pop",
+"sub": "synth",
+"vocal": false,
+"seed": 900,
+"source": "incompetech.com",
+"page": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aerosol of my Love.mp3",
+"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aerosol of my Love.mp3",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+"credit": "\"Aerosol of my Love\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License",
+"moods": [
+"happy",
+"excited"
+],
+"situ": [
+"exercise",
+"night"
+],
+"coverStyle": "electronic"
+},
+{
+"id": "k_carefree",
+"title": "Carefree",
+"artist": "Kevin MacLeod",
+"cat": "acoustic",
+"sub": "folk",
+"vocal": false,
+"seed": 1264,
+"source": "incompetech.com",
+"page": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+"credit": "\"Carefree\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"walking",
+"morning"
+],
+"coverStyle": "acoustic"
+},
+{
+"id": "k_bittersweet",
+"title": "Bittersweet",
+"artist": "Kevin MacLeod",
+"cat": "etc",
+"sub": "film",
+"vocal": false,
+"seed": 1186,
+"source": "incompetech.com",
+"page": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3",
+"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+"credit": "\"Bittersweet\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License",
+"moods": [
+"sad",
+"calm"
+],
+"situ": [
+"night",
+"healing"
+],
+"coverStyle": "healing"
+},
+{
+"id": "k_floating_cities",
+"title": "Floating Cities",
+"artist": "Kevin MacLeod",
+"cat": "etc",
+"sub": "film",
+"vocal": false,
+"seed": 1225,
+"source": "incompetech.com",
+"page": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating Cities.mp3",
+"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating Cities.mp3",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+"credit": "\"Floating Cities\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License",
+"moods": [
+"sad",
+"calm"
+],
+"situ": [
+"night",
+"healing"
+],
+"coverStyle": "healing"
+},
+{
+"id": "k_calmant",
+"title": "Calmant",
+"artist": "Kevin MacLeod",
+"cat": "etc",
+"sub": "newage",
+"vocal": false,
+"seed": 1290,
+"source": "incompetech.com",
+"page": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Calmant.mp3",
+"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Calmant.mp3",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+"credit": "\"Calmant\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License",
+"moods": [
+"calm",
+"angry",
+"sad"
+],
+"situ": [
+"healing",
+"night"
+],
+"coverStyle": "healing"
+},
+{
+"id": "m1",
+"title": "Morning Linen",
+"artist": "Soft Hours",
+"cat": "inst",
+"sub": "piano",
+"vocal": false,
+"seed": 107,
+"source": "MY DAY Original",
+"page": "",
+"url": "",
+"license": "CC0 1.0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"credit": "\"Morning Linen\" — MY DAY Original (자체 제작) · CC0 1.0",
+"coverStyle": "piano",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"situ": [
+"focus",
+"night",
+"healing"
+]
+},
+{
+"id": "m4",
+"title": "느린 걸음",
+"artist": "윤슬",
+"cat": "inst",
+"sub": "piano",
+"vocal": false,
+"seed": 114,
+"source": "MY DAY Original",
+"page": "",
+"url": "",
+"license": "CC0 1.0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"credit": "\"느린 걸음\" — MY DAY Original (자체 제작) · CC0 1.0",
+"coverStyle": "piano",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"situ": [
+"focus",
+"night",
+"healing"
+]
+},
+{
+"id": "m2",
+"title": "햇살이 머무는 창가",
+"artist": "오후의 정원",
+"cat": "acoustic",
+"sub": "guitar",
+"vocal": false,
+"seed": 317,
+"source": "MY DAY Original",
+"page": "",
+"url": "",
+"license": "CC0 1.0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"credit": "\"햇살이 머무는 창가\" — MY DAY Original (자체 제작) · CC0 1.0",
+"coverStyle": "acoustic",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"morning",
+"relax"
+]
+},
+{
+"id": "m7",
+"title": "주말의 온도",
+"artist": "모먼트",
+"cat": "acoustic",
+"sub": "guitar",
+"vocal": false,
+"seed": 324,
+"source": "MY DAY Original",
+"page": "",
+"url": "",
+"license": "CC0 1.0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"credit": "\"주말의 온도\" — MY DAY Original (자체 제작) · CC0 1.0",
+"coverStyle": "acoustic",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"morning",
+"relax"
+]
+},
+{
+"id": "m3",
+"title": "City Bloom",
+"artist": "Neon Petals",
+"cat": "electronic",
+"sub": "synthwave",
+"vocal": false,
+"seed": 457,
+"source": "MY DAY Original",
+"page": "",
+"url": "",
+"license": "CC0 1.0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"credit": "\"City Bloom\" — MY DAY Original (자체 제작) · CC0 1.0",
+"coverStyle": "electronic",
+"moods": [
+"excited"
+],
+"situ": [
+"night",
+"walking"
+]
+},
+{
+"id": "m5",
+"title": "Rain on Velvet",
+"artist": "Lune",
+"cat": "jazz",
+"sub": "bossa",
+"vocal": false,
+"seed": 177,
+"source": "MY DAY Original",
+"page": "",
+"url": "",
+"license": "CC0 1.0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"credit": "\"Rain on Velvet\" — MY DAY Original (자체 제작) · CC0 1.0",
+"coverStyle": "jazz",
+"moods": [
+"happy",
+"calm"
+],
+"situ": [
+"morning",
+"relax"
+]
+},
+{
+"id": "m8",
+"title": "Blue Hour",
+"artist": "Ember & Oak",
+"cat": "jazz",
+"sub": "cool",
+"vocal": false,
+"seed": 184,
+"source": "MY DAY Original",
+"page": "",
+"url": "",
+"license": "CC0 1.0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"credit": "\"Blue Hour\" — MY DAY Original (자체 제작) · CC0 1.0",
+"coverStyle": "jazz",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"relax",
+"night"
+]
+},
+{
+"id": "m6",
+"title": "Breathe Out",
+"artist": "Quiet Mile",
+"cat": "electronic",
+"sub": "ambient",
+"vocal": false,
+"seed": 387,
+"source": "MY DAY Original",
+"page": "",
+"url": "",
+"license": "CC0 1.0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"credit": "\"Breathe Out\" — MY DAY Original (자체 제작) · CC0 1.0",
+"coverStyle": "healing",
+"moods": [
+"tired",
+"calm",
+"angry"
+],
+"situ": [
+"focus",
+"healing",
+"night"
+]
+},
+{
+"id": "m9",
+"title": "괜찮아, 오늘은",
+"artist": "새벽세시",
+"cat": "etc",
+"sub": "newage",
+"vocal": false,
+"seed": 394,
+"source": "MY DAY Original",
+"page": "",
+"url": "",
+"license": "CC0 1.0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"credit": "\"괜찮아, 오늘은\" — MY DAY Original (자체 제작) · CC0 1.0",
+"coverStyle": "healing",
+"moods": [
+"calm",
+"angry",
+"sad"
+],
+"situ": [
+"healing",
+"night"
+]
+}
+],
+"_ext": [
+{
+"src": "ccmixter",
+"cat": "jazz",
+"sub": "swing",
+"title": "Dark Side of your Heart",
+"artist": "Jeris",
+"user": "VJ_Memes",
+"dur": 240,
+"url": "https://ccmixter.org/content/VJ_Memes/VJ_Memes_-_Dark_Side_of_your_Heart.mp3",
+"page": "https://ccmixter.org/files/VJ_Memes/34424",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 4805530,
+"vocal": false,
+"tags": ",media,secret_mixter,remix,fall_2011,trackback,in_video,in_podcast,attribution,audio,mp3,44k,stereo,CBR,archive,zip,blues,fifties,heart_broken,love,newoldies,rock,swing,",
+"id": "x001"
+},
+{
+"src": "ccmixter",
+"cat": "jazz",
+"sub": "swing",
+"title": "Cowboy Glitch (borja vs. go1dfish)",
+"artist": "spinningmerkaba",
+"user": "jlbrock44",
+"dur": 167,
+"url": "https://ccmixter.org/content/jlbrock44/jlbrock44_-_Cowboy_Glitch_(borja_vs._go1dfish).mp3",
+"page": "https://ccmixter.org/files/jlbrock44/33623",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 2679162,
+"vocal": false,
+"tags": ",tubed_by_you,media,remix,trackback,in_web,in_video,bpm_135_140,multiple_formats,attribution,audio,mp3,44k,stereo,CBR,archive,zip,cowboy,instrumental,western,two,step,swing,square_dance,",
+"id": "x002"
+},
+{
+"src": "ccmixter",
+"cat": "jazz",
+"sub": "bossa",
+"title": "Ophelia's Song — Moontan's Arrangement",
+"artist": "m0°ntan",
+"user": "moontan",
+"dur": 278,
+"url": "https://ccmixter.org/content/moontan/moontan_-_Ophelia_s_Song_Moontan_s_Arrangement.mp3",
+"page": "https://ccmixter.org/files/moontan/19249",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 6671716,
+"vocal": true,
+"tags": "media,remix,bpm_090_095,how_i_did_it,trackback,in_album,bossa_nova,female_vocals,guitar,attribution,audio,mp3,44k,stereo,CBR",
+"id": "x003"
+},
+{
+"src": "ccmixter",
+"cat": "jazz",
+"sub": "bossa",
+"title": "Tanto Ruido (Bossa Nova Remix)",
+"artist": "Klaus_N",
+"user": "Klaus_Neumaier",
+"dur": 236,
+"url": "https://ccmixter.org/content/Klaus_Neumaier/Klaus_Neumaier_-_Tanto_Ruido_(Bossa_Nova_Remix).mp3",
+"page": "https://ccmixter.org/files/Klaus_Neumaier/7595",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 3780067,
+"vocal": true,
+"tags": "media,remix,bpm_090_095,trackback,in_video,bossa_nova,female_vocals,guitar,latin,samba,silvia,vocals,attribution,audio,mp3,44k,stereo,CBR",
+"id": "x004"
+},
+{
+"src": "ccmixter",
+"cat": "jazz",
+"sub": "cool",
+"title": "Jazzy eve of heavy seas",
+"artist": "Wired Ant",
+"user": "Wired_Ant",
+"dur": 187,
+"url": "https://ccmixter.org/content/Wired_Ant/Wired_Ant_-_Jazzy_eve_of_heavy_seas.mp3",
+"page": "https://ccmixter.org/files/Wired_Ant/38009",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 5975188,
+"vocal": false,
+"tags": ",media,remix,bpm_160_165,trackback,in_video,in_podcast,in_web,attribution,audio,mp3,44k,stereo,CBR,ambient,brass,breeze,caribbean,downtempo,drums,eve,instrumental,jazz,piano,sea,sea_side,shore,storm,t",
+"id": "x005"
+},
+{
+"src": "ccmixter",
+"cat": "jazz",
+"sub": "cool",
+"title": "A Memory To Drown Me In",
+"artist": "Subliminal",
+"user": "subliminal",
+"dur": 222,
+"url": "https://ccmixter.org/content/subliminal/subliminal_-_A_Memory_To_Drown_Me_In.mp3",
+"page": "https://ccmixter.org/files/subliminal/29049",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 5321919,
+"vocal": true,
+"tags": "media,remix,bpm_065_070,brass,celesta,drums,female_vocals,jazz,mellotron,noatikl,trumpet,attribution,audio,mp3,44k,stereo,CBR",
+"id": "x006"
+},
+{
+"src": "ccmixter",
+"cat": "jazz",
+"sub": "piano",
+"title": "Kinda green (ft. doxent)",
+"artist": "robwalkerpoet",
+"user": "robwalkerpoet",
+"dur": 247,
+"url": "https://ccmixter.org/content/robwalkerpoet/robwalkerpoet_-_Kinda_green_(ft._doxent).mp3",
+"page": "https://ccmixter.org/files/robwalkerpoet/45701",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 3957701,
+"vocal": false,
+"tags": ",media,remix,attribution,audio,mp3,44k,stereo,CBR,archive,zip,music_for_film,piano,jazz,jazz_flute,jazz_shakuhachi,robwalkerpoet,doxent,stefsax,",
+"id": "x007"
+},
+{
+"src": "ccmixter",
+"cat": "pop",
+"sub": "pop",
+"title": "all the time (dogmix)",
+"artist": "oldDog",
+"user": "oldDog",
+"dur": 269,
+"url": "https://ccmixter.org/content/oldDog/oldDog_-_all_the_time_(dogmix).mp3",
+"page": "https://ccmixter.org/files/oldDog/24618",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 9546778,
+"vocal": true,
+"tags": "reduce_reuse_remix,remix,media,female_vocals,pop,attribution,audio,mp3,44k,stereo,VBR",
+"id": "x008"
+},
+{
+"src": "ccmixter",
+"cat": "pop",
+"sub": "pop",
+"title": "Give It Up",
+"artist": "Steven M Bryant",
+"user": "stevieb357",
+"dur": 227,
+"url": "https://ccmixter.org/content/stevieb357/stevieb357_-_Give_It_Up.mp3",
+"page": "https://ccmixter.org/files/stevieb357/32265",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 9073452,
+"vocal": true,
+"tags": "media,remix,bass,chill,drums,electro,electronic,female_vocals,guitar,male_vocals,pop,synthesizer,attribution,audio,mp3,44k,stereo,CBR,VBR",
+"id": "x009"
+},
+{
+"src": "ccmixter",
+"cat": "pop",
+"sub": "pop",
+"title": "Harmony",
+"artist": "logos",
+"user": "Mseq",
+"dur": 192,
+"url": "https://ccmixter.org/content/Mseq/Mseq_-_Harmony.mp3",
+"page": "https://ccmixter.org/files/Mseq/28461",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 7686314,
+"vocal": true,
+"tags": "media,remix,bpm_095_100,trackback,in_video,female_vocals,guitar,pop,attribution,audio,mp3,44k,stereo,CBR",
+"id": "x010"
+},
+{
+"src": "ccmixter",
+"cat": "pop",
+"sub": "synth",
+"title": "Dirtbag",
+"artist": "Geert Veneklaas",
+"user": "geertveneklaas",
+"dur": 240,
+"url": "https://ccmixter.org/content/geertveneklaas/geertveneklaas_-_Dirtbag.mp3",
+"page": "https://ccmixter.org/files/geertveneklaas/20766",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 5756538,
+"vocal": true,
+"tags": "media,remix,bpm_080_085,downtempo,male_vocals,synthpop,attribution,audio,mp3,44k,stereo,CBR",
+"id": "x011"
+},
+{
+"src": "ccmixter",
+"cat": "pop",
+"sub": "city",
+"title": "Light Me On Fire",
+"artist": "Admiral Bob",
+"user": "admiralbob77",
+"dur": 208,
+"url": "https://ccmixter.org/content/admiralbob77/admiralbob77_-_Light_Me_On_Fire.mp3",
+"page": "https://ccmixter.org/files/admiralbob77/30046",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 3333552,
+"vocal": false,
+"tags": "media,remix,bpm_100_105,how_i_did_it,boogie,funk,guitar,saxophone,soul,vintage,attribution,audio,mp3,44k,stereo,CBR",
+"id": "x012"
+},
+{
+"src": "ccmixter",
+"cat": "pop",
+"sub": "city",
+"title": "PeaceLoveSoul",
+"artist": "Jeris",
+"user": "VJ_Memes",
+"dur": 283,
+"url": "https://ccmixter.org/content/VJ_Memes/VJ_Memes_-_PeaceLoveSoul_1.mp3",
+"page": "https://ccmixter.org/files/VJ_Memes/35859",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 5664436,
+"vocal": true,
+"tags": ",media,remix,bpm_095_100,trackback,in_video,attribution,audio,mp3,44k,stereo,CBR,archive,zip,barrisax,bass,brass,clavinet,funk,hammond,hornsection,male_vocals,rhodes,soul,",
+"id": "x013"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "boombap",
+"title": "I dunno",
+"artist": "grapes",
+"user": "grapes",
+"dur": 165,
+"url": "https://ccmixter.org/content/grapes/grapes_-_I_dunno.mp3",
+"page": "https://ccmixter.org/files/grapes/16626",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 4534616,
+"vocal": false,
+"tags": ",media,remix,trackback,in_video,in_podcast,in_web,in_remix,in_album,bpm_090_095,ccplus,attribution,audio,mp3,44k,stereo,VBR,hip_hop,instrumental,",
+"id": "x014"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "boombap",
+"title": "Drops of H2O ( The Filtered Water Treatment )",
+"artist": "J.Lang",
+"user": "djlang59",
+"dur": 315,
+"url": "https://ccmixter.org/content/djlang59/djlang59_-_Drops_of_H2O_(_The_Filtered_Water_Treatment_).mp3",
+"page": "https://ccmixter.org/files/djlang59/37792",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 5045646,
+"vocal": false,
+"tags": ",June_2012,secret_mixter,remix,media,bpm_080_085,editorial_pick,trackback,in_video,in_podcast,in_remix,in_album,in_web,ccplus,attribution,audio,mp3,44k,stereo,CBR,air_tone,bass,chill,drums,guitar,hip_",
+"id": "x015"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "boombap",
+"title": "Parametaphoriquement",
+"artist": "gmz",
+"user": "gmz",
+"dur": 289,
+"url": "https://ccmixter.org/content/gmz/gmz_-_Parametaphoriquement.mp3",
+"page": "https://ccmixter.org/files/gmz/19367",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 7526722,
+"vocal": true,
+"tags": ",media,secret_mixter,remix,how_i_did_it,trackback,in_video,in_podcast,in_web,bpm_105_110,in_remix,attribution,audio,mp3,44k,stereo,VBR,ambient,electro,electronic,experimental,half,hip_hop,house,instru",
+"id": "x016"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "trap",
+"title": "Bilderbergin",
+"artist": "Robbero",
+"user": "Robbero",
+"dur": 208,
+"url": "https://ccmixter.org/content/Robbero/Robbero_-_Bilderbergin.mp3",
+"page": "https://ccmixter.org/files/Robbero/53179",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 8319522,
+"vocal": true,
+"tags": ",media,remix,bpm_130_135,trackback,in_video,attribution,audio,mp3,44k,stereo,CBR,trap,robbero,relax,chill,music,stellarartwars,bass,instrumental,",
+"id": "x017"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "trap",
+"title": "Slow down move over",
+"artist": "reiswerk",
+"user": "Reiswerk",
+"dur": 165,
+"url": "https://ccmixter.org/content/Reiswerk/Reiswerk_-_Slow_down_move_over.mp3",
+"page": "https://ccmixter.org/files/Reiswerk/61062",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 6584991,
+"vocal": true,
+"tags": ",media,remix,bpm_100_105,attribution,audio,mp3,44k,stereo,CBR,archive,zip,trap,hip_hop,synthie,bass,guitar,",
+"id": "x018"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "jazzhop",
+"title": "PARIS",
+"artist": "Bocrew",
+"user": "BOCrew",
+"dur": 203,
+"url": "https://ccmixter.org/content/BOCrew/BOCrew_-_PARIS.mp3",
+"page": "https://ccmixter.org/files/BOCrew/24458",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 4864881,
+"vocal": false,
+"tags": ",media,remix,bpm_100_105,ccplus,attribution,audio,mp3,44k,stereo,CBR,50s,alternative,classic,hip_hop,jazz,paris,",
+"id": "x019"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "jazzhop",
+"title": "donnieozone and mag On My Way",
+"artist": "magmavander",
+"user": "magmavander",
+"dur": 192,
+"url": "https://ccmixter.org/content/magmavander/magmavander_-_donnieozone_and_mag_On_My_Way.mp3",
+"page": "https://ccmixter.org/files/magmavander/43060",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 4606581,
+"vocal": true,
+"tags": ",media,remix,bpm_125_130,editorial_pick,attribution,audio,mp3,44k,stereo,CBR,male_vocals,hip_hop,jazz,electronic,",
+"id": "x020"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "lofi",
+"title": "Hidden Blues",
+"artist": "Pitx",
+"user": "Pitx",
+"dur": 144,
+"url": "https://ccmixter.org/content/Pitx/Pitx_-_Hidden_Blues.mp3",
+"page": "https://ccmixter.org/files/Pitx/27007",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 3170642,
+"vocal": false,
+"tags": ",media,remix,bpm_125_130,trackback,in_video,attribution,audio,mp3,44k,stereo,VBR,acoustic,guitar,improvisation,instrumental,lo_fi,taiko,",
+"id": "x021"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "lofi",
+"title": "Bathroom Blues",
+"artist": "Fireproof_Babies",
+"user": "Fireproof_Babies",
+"dur": 173,
+"url": "https://ccmixter.org/content/Fireproof_Babies/Fireproof_Babies_-_Bathroom_Blues.mp3",
+"page": "https://ccmixter.org/files/Fireproof_Babies/11671",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 6919359,
+"vocal": false,
+"tags": ",media,remix,trackback,in_web,in_video,attribution,audio,mp3,44k,stereo,CBR,blues,experimental,guitar,instrumental,lo_fi,",
+"id": "x022"
+},
+{
+"src": "ccmixter",
+"cat": "hiphop",
+"sub": "lofi",
+"title": "Good to get it out",
+"artist": "charlie_charles",
+"user": "charliecharles",
+"dur": 181,
+"url": "https://ccmixter.org/content/charliecharles/charliecharles_-_Good_to_get_it_out.mp3",
+"page": "https://ccmixter.org/files/charliecharles/54970",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 4351417,
+"vocal": false,
+"tags": ",media,remix,bpm_105_110,attribution,audio,mp3,44k,stereo,CBR,lo_fi,",
+"id": "x023"
+},
+{
+"src": "ccmixter",
+"cat": "acoustic",
+"sub": "guitar",
+"title": "Guitar & Saxophone (Instrumental)",
+"artist": "Aussens@iter",
+"user": "tobias_weber",
+"dur": 131,
+"url": "https://ccmixter.org/content/tobias_weber/tobias_weber_-_Guitar_Saxophone_(Instrumental)_1.mp3",
+"page": "https://ccmixter.org/files/tobias_weber/57935",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 2104758,
+"vocal": false,
+"tags": ",media,remix,multiple_formats,attribution,audio,mp3,44k,stereo,CBR,flac,VBR,aussensaiter,stefsax,instrumental,acoustic,guitar,saxophone,chill,downtempo,music_for_film,music_for_video,video_music,jazz,",
+"id": "x024"
+},
+{
+"src": "ccmixter",
+"cat": "acoustic",
+"sub": "guitar",
+"title": "Terra Incognita(remix)",
+"artist": "@nop",
+"user": "Lancefield",
+"dur": 196,
+"url": "https://ccmixter.org/content/Lancefield/Lancefield_-_Terra_Incognita(remix).mp3",
+"page": "https://ccmixter.org/files/Lancefield/24740",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 3141007,
+"vocal": true,
+"tags": ",reduce_reuse_remix,remix,media,bpm_120_125,trackback,in_video,attribution,audio,mp3,44k,stereo,CBR,acoustic,guitar,male_vocals,",
+"id": "x025"
+},
+{
+"src": "ccmixter",
+"cat": "acoustic",
+"sub": "guitar",
+"title": "Skydance (floatation device mix)",
+"artist": "shagrugge",
+"user": "shagrugge",
+"dur": 217,
+"url": "https://ccmixter.org/content/shagrugge/shagrugge_-_Skydance_(floatation_device_mix).mp3",
+"page": "https://ccmixter.org/files/shagrugge/3953",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 3475331,
+"vocal": true,
+"tags": "media,remix,acoustic,guitar,male_vocals,nature,attribution,audio,mp3,44k,stereo,CBR",
+"id": "x026"
+},
+{
+"src": "ccmixter",
+"cat": "acoustic",
+"sub": "piano",
+"title": "Ethereal Space (cdk Mix)",
+"artist": "cdk",
+"user": "cdk",
+"dur": 238,
+"url": "https://ccmixter.org/content/cdk/cdk_-_Ethereal_Space_(cdk_Mix).mp3",
+"page": "https://ccmixter.org/files/cdk/34151",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 9535783,
+"vocal": true,
+"tags": ",media,remix,bpm_135_140,trackback,in_video,ccplus,attribution,audio,mp3,44k,stereo,CBR,acoustic,bass,chill,downtempo,drums,electro,electronic,experimental,female_vocals,instrumental,piano,synthesizer",
+"id": "x027"
+},
+{
+"src": "ccmixter",
+"cat": "acoustic",
+"sub": "piano",
+"title": "Welcome the Fall",
+"artist": "boomaga",
+"user": "boomaga",
+"dur": 280,
+"url": "https://ccmixter.org/content/boomaga/boomaga_-_Welcome_the_Fall.mp3",
+"page": "https://ccmixter.org/files/boomaga/34476",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 4486000,
+"vocal": true,
+"tags": "media,secret_mixter,remix,fall_2011,bpm_060_065,trackback,in_video,acoustic,bass,downtempo,drums,guitar,male_vocals,piano,rock,attribution,audio,mp3,44k,stereo,CBR",
+"id": "x028"
+},
+{
+"src": "ccmixter",
+"cat": "acoustic",
+"sub": "ssw",
+"title": "Where the Moon Shines Bright",
+"artist": "Kara Square",
+"user": "mindmapthat",
+"dur": 268,
+"url": "https://ccmixter.org/content/mindmapthat/mindmapthat_-_Where_the_Moon_Shines_Bright_1.mp3",
+"page": "https://ccmixter.org/files/mindmapthat/62227",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 10739904,
+"vocal": true,
+"tags": ",media,secret_mixter,remix,mixup,fall_2020,firefly,editorial_pick,bpm_070_075,trackback,in_podcast,multiple_formats,attribution,audio,mp3,48k,stereo,CBR,flac,44k,VBR,male_vocals,female_vocals,acoustic",
+"id": "x029"
+},
+{
+"src": "ccmixter",
+"cat": "inst",
+"sub": "piano",
+"title": "Silence Await",
+"artist": "cdk",
+"user": "cdk",
+"dur": 199,
+"url": "https://ccmixter.org/content/cdk/cdk_-_Silence_Await.mp3",
+"page": "https://ccmixter.org/files/cdk/17432",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 7961122,
+"vocal": false,
+"tags": ",media,remix,trackback,in_podcast,in_video,in_web,bpm_140_145,attribution,audio,mp3,44k,stereo,CBR,chill,downtempo,dub,instrumental,piano,trip_hop,",
+"id": "x030"
+},
+{
+"src": "ccmixter",
+"cat": "inst",
+"sub": "piano",
+"title": "Dj Rkod - Pulse (George Ellinas Remix)",
+"artist": "George_Ellinas",
+"user": "George_Ellinas",
+"dur": 198,
+"url": "https://ccmixter.org/content/George_Ellinas/George_Ellinas_-_Dj_Rkod_-_Pulse_(George_Ellinas_Remix).mp3",
+"page": "https://ccmixter.org/files/George_Ellinas/14073",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 7908877,
+"vocal": false,
+"tags": ",media,remix,trackback,in_video,in_podcast,attribution,audio,mp3,44k,stereo,CBR,bass,drums,electronic,guitar,instrumental,piano,synthesizer,",
+"id": "x031"
+},
+{
+"src": "ccmixter",
+"cat": "inst",
+"sub": "guitar",
+"title": "Spinnin'",
+"artist": "Alex",
+"user": "AlexBeroza",
+"dur": 212,
+"url": "https://ccmixter.org/content/AlexBeroza/AlexBeroza_-_Spinnin_.mp3",
+"page": "https://ccmixter.org/files/AlexBeroza/32423",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 8500289,
+"vocal": false,
+"tags": ",media,secret_mixter,remix,summer_2011,editorial_pick,trackback,in_video,in_podcast,in_remix,in_web,bpm_150_155,ccplus,attribution,audio,mp3,44k,stereo,CBR,bass,dnb,instrumental,drums,electronic,guita",
+"id": "x032"
+},
+{
+"src": "ccmixter",
+"cat": "inst",
+"sub": "guitar",
+"title": "Two Guitars",
+"artist": "Admiral Bob",
+"user": "admiralbob77",
+"dur": 150,
+"url": "https://ccmixter.org/content/admiralbob77/admiralbob77_-_Two_Guitars.mp3",
+"page": "https://ccmixter.org/files/admiralbob77/35879",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 3603724,
+"vocal": false,
+"tags": ",media,secret_mixter,remix,spring_2012,trackback,in_video,in_remix,bpm_080_085,attribution,audio,mp3,44k,stereo,CBR,guitar,nanokey2,nmlb,no_mixter_left_behind,rock,instrumental,",
+"id": "x033"
+},
+{
+"src": "ccmixter",
+"cat": "inst",
+"sub": "violin",
+"title": "Quiet Rain",
+"artist": "onlymeith",
+"user": "onlymeith",
+"dur": 158,
+"url": "https://ccmixter.org/content/onlymeith/onlymeith_-_Quiet_Rain.mp3",
+"page": "https://ccmixter.org/files/onlymeith/33867",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 6315407,
+"vocal": false,
+"tags": ",tubed_by_you,media,remix,trackback,in_video,in_podcast,in_web,bpm_070_075,attribution,audio,mp3,44k,stereo,CBR,choirs,downtempo,instrumental,music_for_film,orchestral,piano,violin,",
+"id": "x034"
+},
+{
+"src": "ccmixter",
+"cat": "inst",
+"sub": "violin",
+"title": "Waiting",
+"artist": "teru",
+"user": "teru",
+"dur": 136,
+"url": "https://ccmixter.org/content/teru/teru_-_Waiting.mp3",
+"page": "https://ccmixter.org/files/teru/8988",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 2186388,
+"vocal": false,
+"tags": "media,remix,bpm_090_095,editorial_pick,trackback,in_video,ambient,classical,violin,attribution,audio,mp3,44k,stereo,CBR",
+"id": "x035"
+},
+{
+"src": "ccmixter",
+"cat": "inst",
+"sub": "cello",
+"title": "The Long Goodbye",
+"artist": "John Pazdan",
+"user": "flatwound",
+"dur": 134,
+"url": "https://ccmixter.org/content/flatwound/flatwound_-_The_Long_Goodbye.mp3",
+"page": "https://ccmixter.org/files/flatwound/14476",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 4304188,
+"vocal": false,
+"tags": ",media,remix,trackback,in_video,in_web,in_remix,in_podcast,in_album,attribution,audio,mp3,44k,stereo,CBR,ambient,cello,instrumental,marimba,thumb_piano,",
+"id": "x036"
+},
+{
+"src": "ccmixter",
+"cat": "inst",
+"sub": "cello",
+"title": "REQUIEM FOR A LOVE",
+"artist": "Bocrew",
+"user": "BOCrew",
+"dur": 226,
+"url": "https://ccmixter.org/content/BOCrew/BOCrew_-_REQUIEM_FOR_A_LOVE.mp3",
+"page": "https://ccmixter.org/files/BOCrew/36439",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 9054086,
+"vocal": false,
+"tags": ",media,remix,bpm_085_090,ccplus,attribution,audio,mp3,44k,stereo,CBR,alice,analog,bocrew,cello,debbizo,electronic,feedunkstar,lofi,onelifetolive,progressive,strangerinparadise,",
+"id": "x037"
+},
+{
+"src": "ccmixter",
+"cat": "inst",
+"sub": "other",
+"title": "Blue Sky Blues",
+"artist": "Kara Square",
+"user": "mindmapthat",
+"dur": 184,
+"url": "https://ccmixter.org/content/mindmapthat/mindmapthat_-_Blue_Sky_Blues_1.mp3",
+"page": "https://ccmixter.org/files/mindmapthat/60675",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 4414110,
+"vocal": false,
+"tags": ",media,secret_mixter,remix,fall_2019,bpm_130_135,ccplus,alternate,attribution,audio,mp3,44k,stereo,CBR,flac,VBR,instrumental,blues,harmonica,harp,ukulele,guitar,electric,organ,drums,electric_guitar,te",
+"id": "x038"
+},
+{
+"src": "ccmixter",
+"cat": "electronic",
+"sub": "edm",
+"title": "This way >>",
+"artist": "ScOmBer",
+"user": "scomber",
+"dur": 212,
+"url": "https://ccmixter.org/content/scomber/scomber_-_This_way_.mp3",
+"page": "https://ccmixter.org/files/scomber/45961",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 7367707,
+"vocal": true,
+"tags": ",media,remix,bpm_125_130,attribution,audio,mp3,44k,stereo,VBR,male_vocals,electronic,chill,edm,synthesizer,bass,drums,",
+"id": "x039"
+},
+{
+"src": "ccmixter",
+"cat": "electronic",
+"sub": "edm",
+"title": "Hang Low",
+"artist": "Zep Hurme",
+"user": "zep_hurme",
+"dur": 292,
+"url": "https://ccmixter.org/content/zep_hurme/zep_hurme_-_Hang_Low.mp3",
+"page": "https://ccmixter.org/files/zep_hurme/60074",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 10331251,
+"vocal": true,
+"tags": ",media,remix,attribution,audio,mp3,44k,stereo,electronic,female_vocals,dance,edm,",
+"id": "x040"
+},
+{
+"src": "ccmixter",
+"cat": "electronic",
+"sub": "house",
+"title": "pROgraM vs. Us3R",
+"artist": "morgantj",
+"user": "morgantj",
+"dur": 175,
+"url": "https://ccmixter.org/content/morgantj/morgantj_-_pROgraM_vs._Us3R.mp3",
+"page": "https://ccmixter.org/files/morgantj/30328",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 5618252,
+"vocal": false,
+"tags": ",media,emergence_artlab,remix,bpm_130_135,trackback,in_video,in_podcast,in_web,multiple_formats,attribution,audio,mp3,44k,stereo,CBR,archive,zip,electronic,house,program,race,tron,user,",
+"id": "x041"
+},
+{
+"src": "ccmixter",
+"cat": "electronic",
+"sub": "house",
+"title": "Come Inside",
+"artist": "Madam Snowflake",
+"user": "snowflake",
+"dur": 236,
+"url": "https://ccmixter.org/content/snowflake/snowflake_-_Come_Inside_1.mp3",
+"page": "https://ccmixter.org/files/snowflake/59564",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 5669243,
+"vocal": true,
+"tags": ",cold_ears,remix,media,bpm_120_125,editorial_pick,trackback,in_video,multiple_formats,attribution,audio,mp3,44k,stereo,CBR,flac,VBR,kalte_ohren,europop,house,chill,downtempo,starfrosch,jerry_spoon,fem",
+"id": "x042"
+},
+{
+"src": "ccmixter",
+"cat": "electronic",
+"sub": "ambient",
+"title": "Never Heard a Rhyme Like This Before",
+"artist": "Scott Altham",
+"user": "scottaltham",
+"dur": 250,
+"url": "https://ccmixter.org/content/scottaltham/scottaltham_-_Never_Heard_a_Rhyme_Like_This_Before.mp3",
+"page": "https://ccmixter.org/files/scottaltham/18619",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 10023751,
+"vocal": false,
+"tags": ",media,remix,bpm_115_120,trackback,in_video,in_web,attribution,audio,mp3,44k,stereo,CBR,ambient,chill,dark,epic,experimental,instrumental,music_for_film,orchestral,",
+"id": "x043"
+},
+{
+"src": "ccmixter",
+"cat": "electronic",
+"sub": "ambient",
+"title": "sevenhundredbeats",
+"artist": "duncan_beattie",
+"user": "duncan_beattie",
+"dur": 210,
+"url": "https://ccmixter.org/content/duncan_beattie/duncan_beattie_-_sevenhundredbeats.mp3",
+"page": "https://ccmixter.org/files/duncan_beattie/7116",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 5046066,
+"vocal": false,
+"tags": ",media,remix,bpm_above_180,how_i_did_it,editorial_pick,in_video,trackback,in_web,attribution,audio,mp3,44k,stereo,CBR,ambient,experimental,guitar,instrumental,piano,synthesizer,",
+"id": "x044"
+},
+{
+"src": "ccmixter",
+"cat": "electronic",
+"sub": "trance",
+"title": "L4M feat. Snowflake - Hot Core (down below)",
+"artist": "l4m",
+"user": "L4M",
+"dur": 291,
+"url": "https://ccmixter.org/content/L4M/L4M_-_L4M_feat._Snowflake_-_Hot_Core_(down_below).mp3",
+"page": "https://ccmixter.org/files/L4M/30649",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 11632893,
+"vocal": true,
+"tags": ",media,remix,bpm_135_140,trackback,in_video,in_album,attribution,audio,mp3,44k,stereo,CBR,anthem_trance,dance,electro,electronic,female_vocals,synthesizer,trance,vocals,",
+"id": "x045"
+},
+{
+"src": "ccmixter",
+"cat": "electronic",
+"sub": "trance",
+"title": "Amari wakaranai kedo",
+"artist": "kulimu",
+"user": "kulimu",
+"dur": 317,
+"url": "https://ccmixter.org/content/kulimu/kulimu_-_Amari_wakaranai_kedo.mp3",
+"page": "https://ccmixter.org/files/kulimu/13575",
+"license": "Attribution",
+"license_url": "http://creativecommons.org/licenses/by/2.5/",
+"size": 8887857,
+"vocal": false,
+"tags": "media,remix,trackback,in_video,bpm_120_125,in_album,electronic,house,japanese,trance,attribution,audio,mp3,44k,stereo,VBR",
+"id": "x046"
+},
+{
+"src": "ccmixter",
+"cat": "electronic",
+"sub": "synthwave",
+"title": "naotko",
+"artist": "naotko",
+"user": "naotko",
+"dur": 249,
+"url": "https://ccmixter.org/content/naotko/naotko_-_naotko.mp3",
+"page": "https://ccmixter.org/files/naotko/42910",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 9956876,
+"vocal": true,
+"tags": ",media,remix,bpm_below_60,how_i_did_it,attribution,audio,mp3,44k,stereo,CBR,female_vocals,experimental,ambient,chillwave,ableton,live9,",
+"id": "x047"
+},
+{
+"src": "ccmixter",
+"cat": "etc",
+"sub": "world",
+"title": "Plains",
+"artist": "gurdonark",
+"user": "gurdonark",
+"dur": 175,
+"url": "https://ccmixter.org/content/gurdonark/gurdonark_-_Plains.mp3",
+"page": "https://ccmixter.org/files/gurdonark/19734",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 4194683,
+"vocal": false,
+"tags": ",media,remix,trackback,in_video,attribution,audio,mp3,44k,stereo,CBR,downtempo,instrumental,pitx,world,",
+"id": "x048"
+},
+{
+"src": "ccmixter",
+"cat": "etc",
+"sub": "world",
+"title": "Winters of our Gratitude",
+"artist": "Ivan Chew",
+"user": "ramblinglibrarian",
+"dur": 155,
+"url": "https://ccmixter.org/content/ramblinglibrarian/ramblinglibrarian_-_Winters_of_our_Gratitude.mp3",
+"page": "https://ccmixter.org/files/ramblinglibrarian/40159",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 3058197,
+"vocal": false,
+"tags": ",gift_of_song,remix,media,bpm_110_115,attribution,audio,mp3,44k,stereo,VBR,christmas,contemplation,reflection,thankful,grateful,mindful,world,singapore,",
+"id": "x049"
+},
+{
+"src": "ccmixter",
+"cat": "etc",
+"sub": "world",
+"title": "Lotus Cube",
+"artist": "Budapest BluesBoy",
+"user": "hepepe",
+"dur": 282,
+"url": "https://ccmixter.org/content/hepepe/hepepe_-_Lotus_Cube.mp3",
+"page": "https://ccmixter.org/files/hepepe/27374",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 10773451,
+"vocal": false,
+"tags": "media,remix,bpm_120_125,metitative,saraswati,tantric,tibet,tibetan,white_cube,world,attribution,audio,mp3,44k,stereo,VBR",
+"id": "x050"
+},
+{
+"src": "ccmixter",
+"cat": "etc",
+"sub": "newage",
+"title": "holy",
+"artist": "Dirk Ködderitzsch",
+"user": "dirkk__dderitzsch",
+"dur": 236,
+"url": "https://ccmixter.org/content/dirkk__dderitzsch/dirkk_dderitzsch_-_holy.mp3",
+"page": "https://ccmixter.org/files/dirkk__dderitzsch/54055",
+"license": "Attribution (3.0)",
+"license_url": "http://creativecommons.org/licenses/by/3.0/",
+"size": 9449292,
+"vocal": false,
+"tags": ",media,remix,bpm_110_115,attribution,audio,mp3,44k,stereo,CBR,ambient,chill,downbeat,nu_jazz,easy_listening,lounge,mood_music,new_age,romantik,soundscape,drone,spiritual,meditation,music_for_film,mode",
+"id": "x051"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "piano",
+"title": "쇼팽 · 마주르카 Op.50 No.2",
+"artist": "Frédéric Chopin",
+"dur": 171,
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Chopin_-_Mazurka-op-50-no-1.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Chopin_-_Mazurka-op-50-no-1.ogg",
+"license": "CC0",
+"license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"size": 2637404,
+"vocal": false,
+"tags": "",
+"orig_title": "Chopin - Mazurka-op-50-no-1",
+"id": "w052"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "piano",
+"title": "쇼팽 · 타란텔라 Op.43",
+"artist": "Olga Gurevich (연주)",
+"dur": 197,
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Chopin-tarantelle-op43.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Chopin-tarantelle-op43.ogg",
+"license": "CC BY-SA 4.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"size": 3485109,
+"vocal": false,
+"tags": "",
+"orig_title": "Chopin-tarantelle-op43",
+"id": "w053"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "violin",
+"title": "바흐 · 무반주 바이올린 파르티타 2번 알르망드",
+"artist": "J.S. Bach",
+"dur": 182,
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bach_Partita_2_-_Allemanda_-_18-04-2013.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Bach_Partita_2_-_Allemanda_-_18-04-2013.ogg",
+"license": "CC0",
+"license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"size": 2131016,
+"vocal": false,
+"tags": "",
+"orig_title": "Bach Partita 2 - Allemanda - 18-04-2013",
+"id": "w054"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "violin",
+"title": "바흐 · 무반주 바이올린 파르티타 3번 가보트",
+"artist": "Vicond (연주)",
+"dur": 176,
+"url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/J.S.Bach_partita_No.3_Gavotte_in_Rondeau.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:J.S.Bach_partita_No.3_Gavotte_in_Rondeau.ogg",
+"license": "CC BY 3.0",
+"license_url": "https://creativecommons.org/licenses/by/3.0",
+"size": 2674187,
+"vocal": false,
+"tags": "",
+"orig_title": "J.S.Bach partita No.3 Gavotte in Rondeau",
+"id": "w055"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "cello",
+"title": "바흐 · 무반주 첼로 모음곡",
+"artist": "John Michel (연주)",
+"dur": 260,
+"url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Allemande.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Allemande.ogg",
+"license": "CC BY-SA 3.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+"size": 5052493,
+"vocal": false,
+"tags": "",
+"orig_title": "JOHN MICHEL CELLO-J S BACH CELLO SUITE 1 in G Allemande",
+"id": "w056"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "orchestra",
+"title": "그리그 · 페르 귄트 「아침」",
+"artist": "Musopen Symphony Orchestra",
+"dur": 229,
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Musopen_-_Morning.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg",
+"license": "Public domain",
+"license_url": "",
+"size": 3453888,
+"vocal": false,
+"tags": "",
+"orig_title": "Musopen - Morning",
+"id": "w057"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "orchestra",
+"title": "그리그 · 산속 마왕의 궁전에서",
+"artist": "Musopen Symphony Orchestra",
+"dur": 154,
+"url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+"license": "Public domain",
+"license_url": "",
+"size": 2155317,
+"vocal": false,
+"tags": "",
+"orig_title": "Musopen - In the Hall Of The Mountain King",
+"id": "w058"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "chamber",
+"title": "브람스 · 클라리넷 트리오 3악장",
+"artist": "Paul Pitman 외 (연주)",
+"dur": 293,
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Brahms_Clarinet_Trio_3.oga",
+"page": "https://commons.wikimedia.org/wiki/File:Brahms_Clarinet_Trio_3.oga",
+"license": "CC0",
+"license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"size": 7997988,
+"vocal": false,
+"tags": "",
+"orig_title": "Brahms Clarinet Trio 3",
+"id": "w059"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "chamber",
+"title": "코렐리 · 트리오 소나타 11-2",
+"artist": "RP & E Goldstein (연주)",
+"dur": 94,
+"url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Corelli-Trio_Sonata_11-2.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Corelli-Trio_Sonata_11-2.ogg",
+"license": "CC BY-SA 2.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+"size": 1958851,
+"vocal": false,
+"tags": "",
+"orig_title": "Corelli-Trio Sonata 11-2",
+"id": "w060"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "symphony",
+"title": "드보르자크 · 교향곡 9번 「신세계로부터」 1악장 (발췌)",
+"artist": "hr-Sinfonieorchester",
+"dur": 153,
+"url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Anton%C3%ADn_Dvo%C5%99%C3%A1k_Symphony_no._9_1st_movement_excerpt.mp3",
+"page": "https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Dvo%C5%99%C3%A1k_Symphony_no._9_1st_movement_excerpt.mp3",
+"license": "CC BY-SA 4.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"size": 6126720,
+"vocal": false,
+"tags": "",
+"orig_title": "Antonín Dvořák Symphony no. 9 1st movement excerpt",
+"id": "w061"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "symphony",
+"title": "모차르트 · 교향곡 41번 「주피터」 3악장",
+"artist": "W.A. Mozart",
+"dur": 273,
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Wolfgang_Amadeus_Mozart_-_Symphony_No._41_3rd_Movement_%28Jupiter%29%2C_K.551.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_No._41_3rd_Movement_(Jupiter),_K.551.ogg",
+"license": "CC BY-SA 3.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+"size": 2441294,
+"vocal": false,
+"tags": "",
+"orig_title": "Wolfgang Amadeus Mozart - Symphony No. 41 3rd Movement (Jupiter), K.551",
+"id": "w062"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "concerto",
+"title": "모차르트 · 바이올린 협주곡 1번 1악장",
+"artist": "European Archive",
+"dur": 357,
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Violin_Concerto_no._1_in_B_flat_major_K._207_I._Allegro_moderato_%28Mozart%29_European_Archive.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Violin_Concerto_no._1_in_B_flat_major_K._207_I._Allegro_moderato_(Mozart)_European_Archive.ogg",
+"license": "Public domain",
+"license_url": "",
+"size": 9621714,
+"vocal": false,
+"tags": "",
+"orig_title": "Violin Concerto no. 1 in B flat major K. 207 I. Allegro moderato (Mozart) European Archive",
+"id": "w063"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "concerto",
+"title": "모차르트 · 협주곡 1번 F장조 2악장",
+"artist": "European Archive",
+"dur": 283,
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Mozart_Concerto_No.1_in_F_major_II._Andante_%28Mozart%29_European_Archive.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Mozart_Concerto_No.1_in_F_major_II._Andante_(Mozart)_European_Archive.ogg",
+"license": "Public domain",
+"license_url": "",
+"size": 7691894,
+"vocal": false,
+"tags": "",
+"orig_title": "Mozart Concerto No.1 in F major II. Andante (Mozart) European Archive",
+"id": "w064"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "baroque",
+"title": "비발디 · 사계 중 「가을」",
+"artist": "Antonio Vivaldi",
+"dur": 304,
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga",
+"page": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga",
+"license": "CC BY-SA 4.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"size": 5052007,
+"vocal": false,
+"tags": "",
+"orig_title": "Vivaldi - Four Seasons 3 Autumn mvt 1 Allegro - John Harrison violin",
+"id": "w065"
+},
+{
+"src": "wikimedia",
+"cat": "classical",
+"sub": "baroque",
+"title": "비발디 · 리코더 협주곡",
+"artist": "Antonio Vivaldi",
+"dur": 202,
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Antonio_Vivaldi_-_concerto_for_recorder_-_3.ogg",
+"page": "https://commons.wikimedia.org/wiki/File:Antonio_Vivaldi_-_concerto_for_recorder_-_3.ogg",
+"license": "CC BY-SA 3.0",
+"license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+"size": 2722779,
+"vocal": false,
+"tags": "",
+"orig_title": "Antonio Vivaldi - concerto for recorder - 3",
+"id": "w066"
+}
+]
+}

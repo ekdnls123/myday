@@ -1,0 +1,975 @@
+[
+{
+"id": "k_aerosol_of_my_love",
+"title": "Aerosol of my Love",
+"artist": "Kevin MacLeod",
+"cat": "pop",
+"style": "팝 · 연주곡",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"morning",
+"relax",
+"walking"
+],
+"tags": [
+"bright",
+"grooving",
+"relaxed"
+],
+"bpm": 100,
+"coverStyle": "electronic",
+"seed": 900,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aerosol of my Love.mp3",
+"credit": "\"Aerosol of my Love\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_glitter_blast",
+"title": "Glitter Blast",
+"artist": "Kevin MacLeod",
+"cat": "pop",
+"style": "팝 · 연주곡",
+"moods": [
+"happy"
+],
+"situ": [
+"morning",
+"walking"
+],
+"tags": [
+"bouncy",
+"bright",
+"grooving"
+],
+"bpm": 100,
+"coverStyle": "electronic",
+"seed": 913,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Glitter Blast.mp3",
+"credit": "\"Glitter Blast\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_sunshine",
+"title": "Sunshine",
+"artist": "Kevin MacLeod",
+"cat": "pop",
+"style": "팝 · 연주곡",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"morning",
+"relax",
+"exercise"
+],
+"tags": [
+"bright",
+"calming",
+"relaxed"
+],
+"bpm": 88,
+"coverStyle": "electronic",
+"seed": 926,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sunshine A.mp3",
+"credit": "\"Sunshine\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_clear_air",
+"title": "Clear Air",
+"artist": "Kevin MacLeod",
+"cat": "pop",
+"style": "팝 · 연주곡",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"focus",
+"morning",
+"relax"
+],
+"tags": [
+"bright",
+"calming",
+"relaxed"
+],
+"bpm": 68,
+"coverStyle": "electronic",
+"seed": 939,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clear Air.mp3",
+"credit": "\"Clear Air\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_bummin_on_tremelo",
+"title": "Bummin on Tremelo",
+"artist": "Kevin MacLeod",
+"cat": "pop",
+"style": "팝 · 연주곡",
+"moods": [
+"calm",
+"excited",
+"happy"
+],
+"situ": [
+"exercise",
+"morning",
+"relax",
+"walking"
+],
+"tags": [
+"grooving",
+"relaxed",
+"bright"
+],
+"bpm": 120,
+"coverStyle": "electronic",
+"seed": 952,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bummin on Tremelo.mp3",
+"credit": "\"Bummin on Tremelo\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_loopster",
+"title": "Loopster",
+"artist": "Kevin MacLeod",
+"cat": "rnb",
+"style": "펑크 · 소울 연주곡",
+"moods": [
+"excited",
+"happy"
+],
+"situ": [
+"morning",
+"walking",
+"exercise"
+],
+"tags": [
+"bright",
+"grooving",
+"driving"
+],
+"bpm": 108,
+"coverStyle": "lofi",
+"seed": 965,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Loopster.mp3",
+"credit": "\"Loopster\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_funkorama",
+"title": "Funkorama",
+"artist": "Kevin MacLeod",
+"cat": "rnb",
+"style": "펑크 · 소울 연주곡",
+"moods": [
+"happy"
+],
+"situ": [
+"walking"
+],
+"tags": [
+"grooving",
+"uplifting"
+],
+"bpm": 101,
+"coverStyle": "lofi",
+"seed": 978,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3",
+"credit": "\"Funkorama\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_shaving_mirror",
+"title": "Shaving Mirror",
+"artist": "Kevin MacLeod",
+"cat": "rnb",
+"style": "펑크 · 소울 연주곡",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"relax"
+],
+"tags": [
+"bouncy",
+"grooving",
+"relaxed"
+],
+"bpm": 78,
+"coverStyle": "lofi",
+"seed": 991,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Shaving Mirror.mp3",
+"credit": "\"Shaving Mirror\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_i_feel_you",
+"title": "I Feel You",
+"artist": "Kevin MacLeod",
+"cat": "indie",
+"style": "인디 록 · 연주곡",
+"moods": [
+"excited"
+],
+"situ": [
+"exercise",
+"walking"
+],
+"tags": [
+"driving",
+"grooving"
+],
+"bpm": 120,
+"coverStyle": "acoustic",
+"seed": 1004,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/I Feel You.mp3",
+"credit": "\"I Feel You\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_last_kiss_goodnight",
+"title": "Last Kiss Goodnight",
+"artist": "Kevin MacLeod",
+"cat": "indie",
+"style": "인디 록 · 연주곡",
+"moods": [
+"calm"
+],
+"situ": [
+"relax"
+],
+"tags": [
+"calming",
+"relaxed"
+],
+"bpm": 60,
+"coverStyle": "acoustic",
+"seed": 1017,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Last Kiss Goodnight.mp3",
+"credit": "\"Last Kiss Goodnight\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_montauk_point",
+"title": "Montauk Point",
+"artist": "Kevin MacLeod",
+"cat": "indie",
+"style": "인디 록 · 연주곡",
+"moods": [
+"excited",
+"happy"
+],
+"situ": [
+"morning",
+"walking",
+"exercise"
+],
+"tags": [
+"bright",
+"bouncy",
+"uplifting"
+],
+"bpm": 118,
+"coverStyle": "acoustic",
+"seed": 1030,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Montauk Point.mp3",
+"credit": "\"Montauk Point\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_summer_day",
+"title": "Summer Day",
+"artist": "Kevin MacLeod",
+"cat": "indie",
+"style": "인디 록 · 연주곡",
+"moods": [
+"calm"
+],
+"situ": [
+"relax"
+],
+"tags": [
+"calming",
+"relaxed"
+],
+"bpm": 60,
+"coverStyle": "acoustic",
+"seed": 1043,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Summer Day.mp3",
+"credit": "\"Summer Day\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_galactic_rap",
+"title": "Galactic Rap",
+"artist": "Kevin MacLeod",
+"cat": "hiphop",
+"style": "힙합 비트 · 연주곡",
+"moods": [
+"calm",
+"excited",
+"tired"
+],
+"situ": [
+"focus",
+"night",
+"relax",
+"walking",
+"exercise"
+],
+"tags": [
+"grooving",
+"mysterious",
+"relaxed"
+],
+"bpm": 120,
+"coverStyle": "lofi",
+"seed": 1056,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Galactic Rap.mp3",
+"credit": "\"Galactic Rap\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_study_and_relax",
+"title": "Study And Relax",
+"artist": "Kevin MacLeod",
+"cat": "jazz",
+"style": "재즈 · 연주곡",
+"moods": [
+"angry",
+"calm",
+"tired"
+],
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"tags": [
+"calming",
+"grooving",
+"relaxed"
+],
+"bpm": 72,
+"coverStyle": "jazz",
+"seed": 1069,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Study And Relax.mp3",
+"credit": "\"Study And Relax\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_night_in_venice",
+"title": "Night in Venice",
+"artist": "Kevin MacLeod",
+"cat": "jazz",
+"style": "재즈 · 연주곡",
+"moods": [
+"calm",
+"tired"
+],
+"situ": [
+"night",
+"relax",
+"walking"
+],
+"tags": [
+"calming",
+"grooving",
+"relaxed"
+],
+"bpm": 114,
+"coverStyle": "jazz",
+"seed": 1082,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night in Venice.mp3",
+"credit": "\"Night in Venice\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_lobby_time",
+"title": "Lobby Time",
+"artist": "Kevin MacLeod",
+"cat": "jazz",
+"style": "재즈 · 연주곡",
+"moods": [
+"calm",
+"excited",
+"tired"
+],
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"tags": [
+"calming",
+"grooving",
+"relaxed"
+],
+"bpm": 128,
+"coverStyle": "jazz",
+"seed": 1095,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lobby Time.mp3",
+"credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_bossabossa",
+"title": "BossaBossa",
+"artist": "Kevin MacLeod",
+"cat": "jazz",
+"style": "재즈 · 연주곡",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"morning",
+"night",
+"relax"
+],
+"tags": [
+"calming",
+"grooving",
+"bright"
+],
+"bpm": 77,
+"coverStyle": "jazz",
+"seed": 1108,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/BossaBossa.mp3",
+"credit": "\"BossaBossa\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_gymnopedie_no_1",
+"title": "Gymnopedie No. 1",
+"artist": "Kevin MacLeod (원곡: 사티)",
+"cat": "classical",
+"style": "클래식",
+"moods": [
+"angry",
+"calm",
+"happy",
+"tired"
+],
+"situ": [
+"focus",
+"healing",
+"night",
+"relax"
+],
+"tags": [
+"calming",
+"relaxed",
+"uplifting"
+],
+"bpm": 77,
+"coverStyle": "piano",
+"seed": 1121,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie No 1.mp3",
+"credit": "\"Gymnopedie No. 1\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_gymnopedie_no_2",
+"title": "Gymnopedie No. 2",
+"artist": "Kevin MacLeod (원곡: 사티)",
+"cat": "classical",
+"style": "클래식",
+"moods": [
+"angry",
+"calm",
+"happy",
+"sad",
+"tired"
+],
+"situ": [
+"focus",
+"healing",
+"relax"
+],
+"tags": [
+"calming",
+"relaxed",
+"uplifting"
+],
+"bpm": 77,
+"coverStyle": "piano",
+"seed": 1134,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie No 2.mp3",
+"credit": "\"Gymnopedie No. 2\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_prelude_in_c_bwv_846",
+"title": "Prelude in C (BWV 846)",
+"artist": "Kevin MacLeod (원곡: 바흐)",
+"cat": "classical",
+"style": "클래식",
+"moods": [
+"angry",
+"calm"
+],
+"situ": [
+"focus",
+"healing",
+"relax"
+],
+"tags": [
+"calming"
+],
+"bpm": 49,
+"coverStyle": "piano",
+"seed": 1147,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude in C - BWV 846.mp3",
+"credit": "\"Prelude in C (BWV 846)\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_cello_suite_1_in_g_prelude",
+"title": "Cello Suite #1 in G - Prelude",
+"artist": "Kevin MacLeod (원곡: 바흐)",
+"cat": "classical",
+"style": "클래식",
+"moods": [
+"angry",
+"calm",
+"happy",
+"tired"
+],
+"situ": [
+"focus",
+"healing",
+"morning",
+"relax"
+],
+"tags": [
+"bright",
+"calming",
+"relaxed"
+],
+"bpm": 88,
+"coverStyle": "piano",
+"seed": 1160,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cello Suite 1 in G - Prelude.mp3",
+"credit": "\"Cello Suite #1 in G - Prelude\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_thaxted_holst",
+"title": "Thaxted (Holst)",
+"artist": "Kevin MacLeod (원곡: 홀스트)",
+"cat": "classical",
+"style": "클래식",
+"moods": [
+"angry",
+"calm",
+"happy"
+],
+"situ": [
+"focus"
+],
+"tags": [
+"uplifting",
+"epic"
+],
+"bpm": 57,
+"coverStyle": "piano",
+"seed": 1173,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thaxted.mp3",
+"credit": "\"Thaxted (Holst)\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_bittersweet",
+"title": "Bittersweet",
+"artist": "Kevin MacLeod",
+"cat": "ost",
+"style": "시네마틱 · OST 스타일",
+"moods": [
+"calm",
+"sad"
+],
+"situ": [
+"healing",
+"night",
+"relax"
+],
+"tags": [
+"calming",
+"relaxed",
+"somber"
+],
+"bpm": 73,
+"coverStyle": "healing",
+"seed": 1186,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3",
+"credit": "\"Bittersweet\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_almost_new",
+"title": "Almost New",
+"artist": "Kevin MacLeod",
+"cat": "ost",
+"style": "시네마틱 · OST 스타일",
+"moods": [
+"calm",
+"happy",
+"sad"
+],
+"situ": [
+"healing",
+"morning",
+"relax"
+],
+"tags": [
+"bright",
+"calming",
+"mysterious"
+],
+"bpm": 80,
+"coverStyle": "healing",
+"seed": 1199,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Almost New.mp3",
+"credit": "\"Almost New\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_rainbows",
+"title": "Rainbows",
+"artist": "Kevin MacLeod",
+"cat": "ost",
+"style": "시네마틱 · OST 스타일",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"healing",
+"morning",
+"relax",
+"walking"
+],
+"tags": [
+"bright",
+"calming",
+"grooving"
+],
+"bpm": 110,
+"coverStyle": "healing",
+"seed": 1212,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rainbows.mp3",
+"credit": "\"Rainbows\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_floating_cities",
+"title": "Floating Cities",
+"artist": "Kevin MacLeod",
+"cat": "ost",
+"style": "시네마틱 · OST 스타일",
+"moods": [
+"calm",
+"excited",
+"sad"
+],
+"situ": [
+"focus",
+"healing",
+"relax"
+],
+"tags": [
+"somber",
+"relaxed",
+"mystical"
+],
+"bpm": 120,
+"coverStyle": "healing",
+"seed": 1225,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating Cities.mp3",
+"credit": "\"Floating Cities\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_morning",
+"title": "Morning",
+"artist": "Kevin MacLeod",
+"cat": "acoustic",
+"style": "어쿠스틱 기타",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"healing",
+"morning",
+"relax"
+],
+"tags": [
+"bright",
+"calming",
+"relaxed"
+],
+"bpm": 60,
+"coverStyle": "acoustic",
+"seed": 1238,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Morning.mp3",
+"credit": "\"Morning\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_evening",
+"title": "Evening",
+"artist": "Kevin MacLeod",
+"cat": "acoustic",
+"style": "어쿠스틱 기타",
+"moods": [
+"calm",
+"happy",
+"sad"
+],
+"situ": [
+"healing",
+"morning",
+"night",
+"relax",
+"walking"
+],
+"tags": [
+"bright",
+"calming",
+"relaxed"
+],
+"bpm": 101,
+"coverStyle": "acoustic",
+"seed": 1251,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Evening.mp3",
+"credit": "\"Evening\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_carefree",
+"title": "Carefree",
+"artist": "Kevin MacLeod",
+"cat": "acoustic",
+"style": "어쿠스틱 기타",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"healing",
+"morning",
+"relax",
+"walking"
+],
+"tags": [
+"bouncy",
+"bright",
+"calming"
+],
+"bpm": 96,
+"coverStyle": "acoustic",
+"seed": 1264,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+"credit": "\"Carefree\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_easy_lemon",
+"title": "Easy Lemon",
+"artist": "Kevin MacLeod",
+"cat": "acoustic",
+"style": "어쿠스틱 기타",
+"moods": [
+"calm",
+"happy"
+],
+"situ": [
+"healing",
+"morning",
+"relax"
+],
+"tags": [
+"bright",
+"calming",
+"relaxed"
+],
+"bpm": 82,
+"coverStyle": "acoustic",
+"seed": 1277,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Easy Lemon.mp3",
+"credit": "\"Easy Lemon\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_calmant",
+"title": "Calmant",
+"artist": "Kevin MacLeod",
+"cat": "etc",
+"style": "뉴에이지 · 월드",
+"moods": [
+"angry",
+"calm",
+"sad"
+],
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"tags": [
+"relaxed",
+"somber"
+],
+"bpm": 58,
+"coverStyle": "healing",
+"seed": 1290,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Calmant.mp3",
+"credit": "\"Calmant\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_avec_soin",
+"title": "Avec Soin",
+"artist": "Kevin MacLeod",
+"cat": "etc",
+"style": "뉴에이지 · 월드",
+"moods": [
+"angry",
+"calm"
+],
+"situ": [
+"focus",
+"healing",
+"relax"
+],
+"tags": [
+"calming",
+"relaxed"
+],
+"bpm": 64,
+"coverStyle": "healing",
+"seed": 1303,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Avec Soin.mp3",
+"credit": "\"Avec Soin\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_paradise_found",
+"title": "Paradise Found",
+"artist": "Kevin MacLeod",
+"cat": "etc",
+"style": "뉴에이지 · 월드",
+"moods": [
+"angry",
+"calm",
+"happy"
+],
+"situ": [
+"morning",
+"walking",
+"exercise"
+],
+"tags": [
+"bright",
+"grooving",
+"bouncy"
+],
+"bpm": 105,
+"coverStyle": "healing",
+"seed": 1316,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Paradise_Found.mp3",
+"credit": "\"Paradise Found\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_cloud_dancer",
+"title": "Cloud Dancer",
+"artist": "Kevin MacLeod",
+"cat": "etc",
+"style": "뉴에이지 · 월드",
+"moods": [
+"angry",
+"calm",
+"excited",
+"happy"
+],
+"situ": [
+"relax",
+"exercise"
+],
+"tags": [
+"grooving",
+"bouncy",
+"bright"
+],
+"bpm": 214,
+"coverStyle": "healing",
+"seed": 1329,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cloud Dancer.mp3",
+"credit": "\"Cloud Dancer\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_chillin_hard",
+"title": "Chillin Hard",
+"artist": "Kevin MacLeod",
+"cat": "hiphop",
+"style": "힙합 비트 · 연주곡",
+"moods": [
+"calm",
+"tired"
+],
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"tags": [
+"relaxed",
+"grooving"
+],
+"bpm": 80,
+"coverStyle": "lofi",
+"seed": 1342,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Chillin Hard.mp3",
+"credit": "\"Chillin Hard\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+},
+{
+"id": "k_past_sadness",
+"title": "Past Sadness",
+"artist": "Kevin MacLeod",
+"cat": "hiphop",
+"style": "힙합 비트 · 연주곡",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"tags": [
+"calming",
+"grooving",
+"relaxed"
+],
+"bpm": 72,
+"coverStyle": "lofi",
+"seed": 1355,
+"src_kind": "incompetech",
+"source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Past Sadness.mp3",
+"credit": "\"Past Sadness\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License"
+}
+]

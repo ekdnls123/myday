@@ -1,0 +1,1812 @@
+[
+{
+"id": "m1",
+"title": "Morning Linen",
+"artist": "Soft Hours",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"happy",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 107,
+"root": 55,
+"mode": "major",
+"bpm": 79,
+"len": 66,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"morning",
+"focus",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "m4",
+"title": "느린 걸음",
+"artist": "윤슬",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 114,
+"root": 55,
+"mode": "minor",
+"bpm": 78,
+"len": 58,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"focus",
+"night",
+"healing"
+],
+"src_kind": "self"
+},
+{
+"id": "p03",
+"title": "첫눈 오는 오후",
+"artist": "윤슬",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"happy",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 121,
+"root": 52,
+"mode": "major",
+"bpm": 78,
+"len": 67,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"morning",
+"focus",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "p04",
+"title": "Paper Moon",
+"artist": "Ivory Room",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"happy",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 128,
+"root": 48,
+"mode": "lydian",
+"bpm": 67,
+"len": 55,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"morning",
+"focus",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "p05",
+"title": "유리창 너머",
+"artist": "하루피아노",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"happy",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 135,
+"root": 55,
+"mode": "major",
+"bpm": 71,
+"len": 56,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"morning",
+"focus",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "p06",
+"title": "Quiet Library",
+"artist": "Soft Hours",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 142,
+"root": 50,
+"mode": "minor",
+"bpm": 79,
+"len": 53,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"focus",
+"night",
+"healing"
+],
+"src_kind": "self"
+},
+{
+"id": "p07",
+"title": "새벽 네 시의 편지",
+"artist": "하루피아노",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 149,
+"root": 57,
+"mode": "minor",
+"bpm": 74,
+"len": 66,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"focus",
+"night",
+"healing"
+],
+"src_kind": "self"
+},
+{
+"id": "p08",
+"title": "Slow Tide",
+"artist": "Ivory Room",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"happy",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 156,
+"root": 48,
+"mode": "lydian",
+"bpm": 67,
+"len": 52,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"morning",
+"focus",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "p09",
+"title": "오래된 사진첩",
+"artist": "윤슬",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 163,
+"root": 57,
+"mode": "minor",
+"bpm": 64,
+"len": 53,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"focus",
+"night",
+"healing"
+],
+"src_kind": "self"
+},
+{
+"id": "p10",
+"title": "Snow Lantern",
+"artist": "Ivory Room",
+"genre": "piano",
+"genreLabel": "피아노·뉴에이지",
+"moods": [
+"calm",
+"sad",
+"tired"
+],
+"tags": [
+"잔잔한",
+"서정적인",
+"피아노"
+],
+"seed": 170,
+"root": 50,
+"mode": "minor",
+"bpm": 68,
+"len": 59,
+"bossa": false,
+"cat": "etc",
+"style": "뉴에이지 피아노",
+"situ": [
+"focus",
+"night",
+"healing"
+],
+"src_kind": "self"
+},
+{
+"id": "m5",
+"title": "Rain on Velvet",
+"artist": "Lune",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 177,
+"root": 57,
+"mode": "major",
+"bpm": 85,
+"len": 66,
+"bossa": false,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"relax",
+"night",
+"morning"
+],
+"src_kind": "self"
+},
+{
+"id": "m8",
+"title": "Blue Hour",
+"artist": "Ember & Oak",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 184,
+"root": 53,
+"mode": "dorian",
+"bpm": 112,
+"len": 58,
+"bossa": true,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"morning",
+"relax",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "j03",
+"title": "Café de Lumière",
+"artist": "Lune",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 191,
+"root": 57,
+"mode": "minor",
+"bpm": 98,
+"len": 61,
+"bossa": false,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"relax",
+"night",
+"morning"
+],
+"src_kind": "self"
+},
+{
+"id": "j04",
+"title": "Sunday Bossa",
+"artist": "Rio Paper",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 198,
+"root": 55,
+"mode": "major",
+"bpm": 84,
+"len": 54,
+"bossa": true,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"morning",
+"relax",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "j05",
+"title": "Midnight Stroll",
+"artist": "Ember & Oak",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 205,
+"root": 55,
+"mode": "major",
+"bpm": 101,
+"len": 65,
+"bossa": false,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"relax",
+"night",
+"morning"
+],
+"src_kind": "self"
+},
+{
+"id": "j06",
+"title": "라임 소다",
+"artist": "보사노바 클럽",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 212,
+"root": 57,
+"mode": "dorian",
+"bpm": 89,
+"len": 60,
+"bossa": true,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"morning",
+"relax",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "j07",
+"title": "Velvet Corner",
+"artist": "Lune",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 219,
+"root": 53,
+"mode": "minor",
+"bpm": 98,
+"len": 68,
+"bossa": false,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"relax",
+"night",
+"morning"
+],
+"src_kind": "self"
+},
+{
+"id": "j08",
+"title": "Copacabana Morning",
+"artist": "Rio Paper",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 226,
+"root": 53,
+"mode": "major",
+"bpm": 85,
+"len": 54,
+"bossa": true,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"morning",
+"relax",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "j09",
+"title": "Late Night Diner",
+"artist": "Ember & Oak",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 233,
+"root": 57,
+"mode": "major",
+"bpm": 90,
+"len": 64,
+"bossa": false,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"relax",
+"night",
+"morning"
+],
+"src_kind": "self"
+},
+{
+"id": "j10",
+"title": "재즈바의 창가",
+"artist": "보사노바 클럽",
+"genre": "jazz",
+"genreLabel": "재즈·보사노바",
+"moods": [
+"calm",
+"happy"
+],
+"tags": [
+"여유로운",
+"카페",
+"재즈"
+],
+"seed": 240,
+"root": 50,
+"mode": "dorian",
+"bpm": 102,
+"len": 64,
+"bossa": true,
+"cat": "jazz",
+"style": "재즈 · 보사노바",
+"situ": [
+"morning",
+"relax",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "l01",
+"title": "Study Room",
+"artist": "Night Desk",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 247,
+"root": 50,
+"mode": "major",
+"bpm": 70,
+"len": 52,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "l02",
+"title": "비 오는 스터디카페",
+"artist": "모먼트 테이프",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 254,
+"root": 52,
+"mode": "dorian",
+"bpm": 76,
+"len": 53,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "l03",
+"title": "Tape Memories",
+"artist": "lofi daily",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 261,
+"root": 55,
+"mode": "minor",
+"bpm": 82,
+"len": 64,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "l04",
+"title": "Cozy Desk",
+"artist": "Night Desk",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 268,
+"root": 55,
+"mode": "major",
+"bpm": 72,
+"len": 58,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "l05",
+"title": "Night Bus",
+"artist": "lofi daily",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 275,
+"root": 48,
+"mode": "major",
+"bpm": 78,
+"len": 62,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "l06",
+"title": "Homework Beats",
+"artist": "Night Desk",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 282,
+"root": 50,
+"mode": "dorian",
+"bpm": 79,
+"len": 62,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "l07",
+"title": "Matcha Break",
+"artist": "모먼트 테이프",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 289,
+"root": 50,
+"mode": "minor",
+"bpm": 83,
+"len": 55,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "l08",
+"title": "Window Seat",
+"artist": "lofi daily",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 296,
+"root": 52,
+"mode": "major",
+"bpm": 77,
+"len": 55,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "l09",
+"title": "Slow Sunday",
+"artist": "모먼트 테이프",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 303,
+"root": 50,
+"mode": "major",
+"bpm": 71,
+"len": 66,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "l10",
+"title": "Focus Mode",
+"artist": "Night Desk",
+"genre": "lofi",
+"genreLabel": "로파이·집중",
+"moods": [
+"tired",
+"calm"
+],
+"tags": [
+"집중",
+"편안한",
+"로파이"
+],
+"seed": 310,
+"root": 55,
+"mode": "dorian",
+"bpm": 75,
+"len": 58,
+"bossa": false,
+"cat": "hiphop",
+"style": "로파이 힙합",
+"situ": [
+"focus",
+"night",
+"relax"
+],
+"src_kind": "self"
+},
+{
+"id": "m2",
+"title": "햇살이 머무는 창가",
+"artist": "오후의 정원",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"happy",
+"excited"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 317,
+"root": 55,
+"mode": "major",
+"bpm": 108,
+"len": 58,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"morning",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "m7",
+"title": "주말의 온도",
+"artist": "모먼트",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"happy",
+"excited"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 324,
+"root": 48,
+"mode": "major",
+"bpm": 96,
+"len": 65,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"morning",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "a03",
+"title": "Picnic Day",
+"artist": "Lemon Grove",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"happy",
+"excited"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 331,
+"root": 48,
+"mode": "major",
+"bpm": 104,
+"len": 55,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"morning",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "a04",
+"title": "자전거 산책",
+"artist": "오후의 정원",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"sad",
+"calm"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 338,
+"root": 55,
+"mode": "minor",
+"bpm": 105,
+"len": 58,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"healing",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "a05",
+"title": "Lemon Tree Lane",
+"artist": "Lemon Grove",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"happy",
+"excited"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 345,
+"root": 50,
+"mode": "major",
+"bpm": 100,
+"len": 61,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"morning",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "a06",
+"title": "Hello Sunshine",
+"artist": "Paper Kites Club",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"happy",
+"excited"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 352,
+"root": 50,
+"mode": "major",
+"bpm": 98,
+"len": 57,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"morning",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "a07",
+"title": "봄날의 편지",
+"artist": "모먼트",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"sad",
+"calm"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 359,
+"root": 55,
+"mode": "minor",
+"bpm": 111,
+"len": 55,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"healing",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "a08",
+"title": "Road Trip",
+"artist": "Paper Kites Club",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"sad",
+"calm"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 366,
+"root": 50,
+"mode": "minor",
+"bpm": 96,
+"len": 58,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"healing",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "a09",
+"title": "Coffee & Guitar",
+"artist": "오후의 정원",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"happy",
+"excited"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 373,
+"root": 55,
+"mode": "major",
+"bpm": 100,
+"len": 52,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"morning",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "a10",
+"title": "Little Things",
+"artist": "Lemon Grove",
+"genre": "acoustic",
+"genreLabel": "팝·어쿠스틱",
+"moods": [
+"happy",
+"excited"
+],
+"tags": [
+"밝은",
+"경쾌한",
+"어쿠스틱"
+],
+"seed": 380,
+"root": 57,
+"mode": "major",
+"bpm": 102,
+"len": 61,
+"bossa": false,
+"cat": "acoustic",
+"style": "어쿠스틱 팝",
+"situ": [
+"morning",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "m6",
+"title": "Breathe Out",
+"artist": "Quiet Mile",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 387,
+"root": 55,
+"mode": "major",
+"bpm": 55,
+"len": 54,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "m9",
+"title": "괜찮아, 오늘은",
+"artist": "새벽세시",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 394,
+"root": 50,
+"mode": "minor",
+"bpm": 57,
+"len": 59,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "h03",
+"title": "Deep Forest",
+"artist": "Quiet Mile",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 401,
+"root": 50,
+"mode": "lydian",
+"bpm": 63,
+"len": 63,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "h04",
+"title": "숨 고르기",
+"artist": "새벽세시",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 408,
+"root": 53,
+"mode": "dorian",
+"bpm": 63,
+"len": 66,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "h05",
+"title": "Moonlit Lake",
+"artist": "Still Water",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 415,
+"root": 52,
+"mode": "major",
+"bpm": 63,
+"len": 67,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "h06",
+"title": "Inner Calm",
+"artist": "Quiet Mile",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 422,
+"root": 57,
+"mode": "minor",
+"bpm": 56,
+"len": 64,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "h07",
+"title": "Ocean Breath",
+"artist": "Still Water",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 429,
+"root": 52,
+"mode": "lydian",
+"bpm": 64,
+"len": 56,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "h08",
+"title": "Starlight Meditation",
+"artist": "Still Water",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 436,
+"root": 53,
+"mode": "dorian",
+"bpm": 57,
+"len": 59,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "h09",
+"title": "따뜻한 차 한 잔",
+"artist": "새벽세시",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 443,
+"root": 48,
+"mode": "major",
+"bpm": 57,
+"len": 57,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "h10",
+"title": "Floating",
+"artist": "Quiet Mile",
+"genre": "healing",
+"genreLabel": "힐링·명상",
+"moods": [
+"angry",
+"sad",
+"calm",
+"tired"
+],
+"tags": [
+"명상",
+"힐링",
+"고요한"
+],
+"seed": 450,
+"root": 48,
+"mode": "minor",
+"bpm": 64,
+"len": 58,
+"bossa": false,
+"cat": "etc",
+"style": "명상 · 앰비언트",
+"situ": [
+"healing",
+"relax",
+"night"
+],
+"src_kind": "self"
+},
+{
+"id": "m3",
+"title": "City Bloom",
+"artist": "Neon Petals",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 457,
+"root": 48,
+"mode": "minor",
+"bpm": 124,
+"len": 67,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "e02",
+"title": "Neon Run",
+"artist": "Neon Petals",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 464,
+"root": 57,
+"mode": "major",
+"bpm": 119,
+"len": 65,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "e03",
+"title": "Weekend Rush",
+"artist": "Volt Garden",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 471,
+"root": 50,
+"mode": "minor",
+"bpm": 119,
+"len": 55,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "e04",
+"title": "Pulse",
+"artist": "Volt Garden",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 478,
+"root": 50,
+"mode": "dorian",
+"bpm": 126,
+"len": 60,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "e05",
+"title": "하이파이브",
+"artist": "비트온",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 485,
+"root": 52,
+"mode": "minor",
+"bpm": 124,
+"len": 60,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "e06",
+"title": "Skyline Drive",
+"artist": "Neon Petals",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 492,
+"root": 55,
+"mode": "major",
+"bpm": 125,
+"len": 61,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "e07",
+"title": "Electric Bloom",
+"artist": "Volt Garden",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 499,
+"root": 57,
+"mode": "minor",
+"bpm": 120,
+"len": 54,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "e08",
+"title": "Party Light",
+"artist": "비트온",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 506,
+"root": 52,
+"mode": "dorian",
+"bpm": 121,
+"len": 67,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "e09",
+"title": "Jump!",
+"artist": "비트온",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 513,
+"root": 57,
+"mode": "minor",
+"bpm": 119,
+"len": 60,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+},
+{
+"id": "e10",
+"title": "Sunset Rave",
+"artist": "Neon Petals",
+"genre": "electronic",
+"genreLabel": "신나는 음악·일렉트로닉",
+"moods": [
+"excited",
+"happy"
+],
+"tags": [
+"신나는",
+"에너지",
+"댄스"
+],
+"seed": 520,
+"root": 52,
+"mode": "major",
+"bpm": 121,
+"len": 52,
+"bossa": false,
+"cat": "pop",
+"style": "일렉트로 팝",
+"situ": [
+"exercise",
+"walking"
+],
+"src_kind": "self"
+}
+]
